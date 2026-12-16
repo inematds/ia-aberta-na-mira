@@ -124,7 +124,7 @@ Leia dados.json e escreva textos/pt.json no mesmo formato do kit inematds/ia-abe
 Não invente número. Se faltar, escreva "não achei" e pare.
 ```
 
-Confira: `python3 -m unittest testes.test_kit.Kit.test_02_numeros_dos_textos_pt_existem_nos_dados` → `OK` (todo número do texto existe nos dados). A suíte inteira só passa depois do Passo 6: até lá, `test_03` e `test_04` falham porque faltam EN e ES. Para seguir antes, copie o PT: `cp textos/pt.json textos/en.json && cp textos/pt.json textos/es.json`.
+Confira: `python3 -m unittest testes.test_kit.Kit.test_02_numeros_dos_textos_pt_existem_nos_dados` → `OK` (todo número do texto existe nos dados). A suíte inteira só passa depois do Passo 6: até lá, `test_03`, `test_04`, `test_06` e `test_07` falham porque todos precisam de EN e ES. Para seguir antes, copie o PT: `cp textos/pt.json textos/en.json && cp textos/pt.json textos/es.json`.
 
 ### Passo 6. EN e ES
 Objetivo: os mesmos textos em inglês e espanhol, com as mesmas chaves e os mesmos decimais. 🤖 tradutor
