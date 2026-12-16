@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IA aberta na mira — entenda a briga de 2027 e monte o seu plano B</title>
+<meta name="description" content="A IA aberta chegou a 78% do uso no OpenRouter e entrou na mira em 2026. Entenda com dados de fonte aberta e monte o seu plano B para não parar se uma porta fechar.">
+<meta property="og:title" content="IA aberta na mira: os dados de 2026 e o seu plano B">
+<meta property="og:description" content="Por que a IA aberta virou a briga de 2027, com fonte e data, e o seu plano B. Grátis no inema.club.">
+<meta property="og:image" content="https://inematds.github.io/ia-aberta-na-mira/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/ia-aberta-na-mira/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/ia-aberta-na-mira/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/ia-aberta-na-mira/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas deste guia */
+.scan svg{width:100%;height:auto;display:block}
+.scan text{fill:var(--txt);font:600 11px Inter,system-ui,sans-serif}
+.scan .d{fill:var(--mut);font-size:10px;font-weight:500}
+.c1 .ax{stroke:var(--line);stroke-width:1.5}
+.c1 .meia{stroke:var(--mut);stroke-width:1;stroke-dasharray:4 4}
+.c1 .b{fill:var(--mut)}.c1 .b.y{fill:var(--amb)}.c1 .b.g{fill:none;stroke:var(--mut);stroke-width:2;stroke-dasharray:5 3}
+.c1 .v{font:800 13px Sora,system-ui,sans-serif}
+.nota-c{margin:10px 0 0;font-size:.95rem;color:var(--txt)}
+.c2 .lt{stroke:var(--line);stroke-width:3;stroke-linecap:round}
+.c2 .pin{fill:var(--amb);stroke:var(--bg);stroke-width:3}
+.c2 .sn{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.c2 .sn li{display:flex;gap:10px;align-items:baseline;padding:7px 10px;border:1px solid var(--line);border-radius:10px;font-size:.9rem;line-height:1.35}
+.c2 .sn b{flex:none;font-family:Sora,system-ui,sans-serif;color:var(--amb);min-width:44px}
+.c2 .vere{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;font-size:.88rem}
+.c2 .vere span{padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mut)}
+.c2 .vere .sim,.c2 .vere .nao{color:var(--txt);font-weight:600}
+.c3 .pb{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.c3 .pb li{display:grid;grid-template-columns:1fr auto 46px;gap:8px;align-items:center;font-size:.88rem;padding:5px 8px;border-bottom:1px solid var(--line)}
+.c3 .pb b{font-size:.8rem;padding:2px 8px;border-radius:999px;border:1px solid var(--line)}
+.c3 .pb b.r{color:var(--txt)}.c3 .pb b.k{color:var(--mut)}
+.c3 .pb i{font-style:normal;font-family:Sora,system-ui,sans-serif;font-weight:800;text-align:right;color:var(--amb)}
+.c3 .med{display:flex;height:14px;margin:12px 0 0;border-radius:999px;background:var(--bg2);border:1px solid var(--line);overflow:hidden}
+.c3 .med span{display:block;height:100%;background:var(--amb);border-right:1px solid var(--bg)}
+.c3 .med span[data-at]{opacity:0}.c3 .med span.on{opacity:1}
+.c3 .pbn{margin:10px 0 0;font-size:1rem}.c3 .pbn b{font-family:Sora,system-ui,sans-serif;font-size:1.4rem;color:var(--amb)}
+.c3 .pba{margin:6px 0 0;font-size:.9rem;color:var(--mut)}
+.q-img{margin:16px 0 18px}.q-img img{display:block;width:100%;height:auto}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🎯 IA aberta na mira</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">As 3 partes</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">IA aberta na mira</span> <span class="esp">os dados de 2026 e o seu plano B</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">A IA aberta é 78% do uso.</span> <span class="l">Agora ela está na mira.</span> <span class="l">Monte o seu plano B.</span></span>
+</h1>
+<p class="lead">Os modelos abertos, que qualquer um baixa e que vêm na maior parte da China, chegaram a 78% do uso no OpenRouter, um mercado com centenas de IAs, em novembro de 2026. Em dezembro, o governo britânico mediu o risco e um projeto de lei nos EUA mirou neles. O kit mostra os dados com fonte e monta o seu plano B.</p>
+</div>
+<figure class="f2"><img alt="Banner IA aberta na mira: por que a IA aberta virou a briga de 2027, os dados de 2026 com fonte e o seu plano B" height="788" src="assets/banner.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copiar o pedido e começar</a>
+<a class="btn ghost" href="#jeitos">Ver as 3 partes</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis. Os dados e as perguntas do plano B estão nesta página.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Cada número tem fonte e data. Projeto de lei aparece como projeto.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>O kit não baixa nem roda modelo de IA: ele só orienta.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Mão segurando uma chave reserva com chaveiro amarelo na frente de um notebook" height="733" src="assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+
+
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">Em uma frase</p>
+<p class="frase"><strong>Você quer entender por que a IA aberta virou briga e não ficar parado se a IA que você usa mudar de regra, de preço ou sair do ar.</strong> Este kit gratuito traz três coisas:</p>
+<ul class="tres-j">
+<li>os gráficos com fonte: o que aconteceu em 2026 no uso, no dinheiro, na programação, no preço e no risco;</li>
+<li>os sinais para conferir: o que olhar em 2027, com data e com o que confirma ou derruba cada aposta;</li>
+<li>o plano B: perguntas de sim ou não que dão a sua nota de dependência e as ações mais urgentes.</li>
+</ul>
+<p class="mut">Tudo dá para ler nesta página. O kit roda no computador, sem internet e sem IA, e não baixa nem roda modelo nenhum.</p>
+<h2 style="margin-top:44px">O que é IA de pesos abertos</h2>
+<p class="sub">Todo modelo de IA é, no fundo, um arquivo enorme de números, chamados pesos. No modelo fechado, como o Claude ou o ChatGPT, o arquivo fica com a empresa e você usa pelo site ou pela conta dela. No modelo de pesos abertos, o arquivo é publicado: qualquer um baixa, roda no próprio servidor e muda. Depois de publicado, ninguém consegue recolher.</p>
+
+<p class="analogia"><b>Como no dia a dia:</b> o programa que você instala no computador e o programa que você só usa pelo site. O instalado continua funcionando se a empresa mudar a regra; o do site muda junto com ela. Só que instalar pede máquina e cuidado.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quem</p>
+<h2>É para você se…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Dona de uma loja de roupas no balcão, com o notebook aberto ao lado" class="quem-img" height="507" loading="lazy" src="assets/quem-dono.jpg" width="760"/>
+<h3>Você toca uma pequena empresa com uma IA paga</h3>
+<p>Atendimento, proposta, contrato. Se a IA mudar o preço, recusar um pedido ou sair do ar, você quer saber quanto do seu dia para.</p>
+<p class="usa">Usa: o plano B</p></article>
+<article class="pub"><img alt="Contador sentado à mesa do escritório, olhando para a câmera" class="quem-img" height="507" loading="lazy" src="assets/quem-prof.jpg" width="760"/>
+<h3>Você usa IA todo dia no trabalho e lê as notícias</h3>
+<p>Relatório, e-mail, planilha. Chegam manchetes de "a China venceu" e de "vão proibir". Você quer os números com fonte antes de mudar alguma coisa.</p>
+<p class="usa">Usa: os gráficos com fonte</p></article>
+<article class="pub"><img alt="Programadora em casa, sorrindo, com o notebook atrás" class="quem-img" height="507" loading="lazy" src="assets/quem-dev.jpg" width="760"/>
+<h3>Você programa e já testou um modelo aberto</h3>
+<p>Kimi, DeepSeek, GLM. Você quer saber o que mudou em 2026, o risco que foi medido e o que acompanhar em 2027, sem torcida.</p>
+<p class="usa">Usa: os sinais para conferir</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Banner com as seis partes do guia: abertos no uso, abertos no dinheiro, programação, de onde vêm, o risco e o outro lado, seu plano B" height="788" loading="lazy" src="assets/banner-grade.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Como funciona</p>
+<h2>Como você usa o kit, em 3 passos</h2>
+<p class="sub">Os dois primeiros você faz hoje. O terceiro volta na data de cada sinal.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Você lê os gráficos</h3></header>
+<div class="quem"><span class="tag">Você</span><p>São 7 gráficos com fonte e data. Cada um diz o que mostra e o cuidado ao ler, e separa o que foi medido do que é fato, fala ou projeto de lei.</p></div>
+<p class="porque"><span>Por quê</span> Notícia sobre IA chega com torcida. O gráfico mostra o número, a data e o limite dele.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>Você faz o seu plano B</h3></header>
+<div class="quem"><span class="tag">Você</span><p>Responde 8 perguntas de sim ou não sobre como usa a IA hoje.</p></div>
+<div class="quem"><span class="tag prog">O programa</span><p>Soma os pesos das respostas, dá a nota de 0 a 10 e lista até 3 ações, da mais urgente para a menos.</p></div>
+<p class="porque"><span>Por quê</span> Saber quanto você depende de uma IA vem antes de escolher outra.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>A IA confere os sinais na data</h3></header>
+<div class="quem"><span class="tag ia">A IA</span><p>Na data de cada sinal, abre a página da fonte e mostra o trecho que responde, com o link.</p></div>
+<div class="quem"><span class="tag">Você</span><p>Abre o link e diz sim. Sem fonte, nada é registrado.</p></div>
+<p class="porque"><span>Por quê</span> Assim a aposta de hoje vira cobrança amanhã, e não opinião.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">As 3 partes</p>
+<h2>Gráficos, sinais e plano B: o que cada parte entrega</h2>
+<p class="sub">Cada animação abaixo usa os números da própria parte, tirados do kit. As fontes estão em cada gráfico e no arquivo de dados do kit.</p>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="scan c1" data-cena="5"><div class="ctl"><span>Abertos no uso do OpenRouter</span><button data-btn="" type="button">Pausar</button></div>
+<svg viewBox="0 0 300 210" role="img" aria-label="Parte dos modelos abertos nos tokens do OpenRouter: cerca de 30% no fim de 2025, 31% em março, 73% em 9 de novembro e 78% em 23 de novembro de 2026; no gasto em dólar, 29% na semana de 23 de novembro">
+<path class="ax" d="M12 180h280"/><path class="meia" d="M12 105h280"/><text class="d" x="14" y="100">metade</text>
+<g data-at="1"><rect class="b" x="20" y="135" width="38" height="45" rx="4"/><text class="v" x="39" y="129" text-anchor="middle">~30%</text><text class="d" x="39" y="196" text-anchor="middle">fim 2025</text></g>
+<g data-at="2"><rect class="b" x="74" y="133.5" width="38" height="46.5" rx="4"/><text class="v" x="93" y="127" text-anchor="middle">31%</text><text class="d" x="93" y="196" text-anchor="middle">março</text></g>
+<g data-at="3"><rect class="b" x="128" y="70.5" width="38" height="109.5" rx="4"/><text class="v" x="147" y="64" text-anchor="middle">73%</text><text class="d" x="147" y="196" text-anchor="middle">09/11</text></g>
+<g data-at="4"><rect class="b y" x="182" y="63" width="38" height="117" rx="4"/><text class="v" x="201" y="56" text-anchor="middle">78%</text><text class="d" x="201" y="196" text-anchor="middle">23/11</text></g>
+<g data-at="5"><rect class="b g" x="240" y="136.5" width="38" height="43.5" rx="4"/><text class="v" x="259" y="130" text-anchor="middle">29%</text><text class="d" x="259" y="196" text-anchor="middle">no gasto</text></g>
+</svg>
+<p class="nota-c" data-at="5">Na semana de 23/11/2026: 78% dos tokens, mas só 29% do dinheiro.</p></div>
+<div class="jl-txt">
+<p class="num">Parte 1</p>
+<h3>Gráficos com fonte</h3>
+<p class="bom">O que aconteceu em 2026, em 7 gráficos com fonte e data.</p>
+<p>Token é o pedaço de texto que a IA lê ou escreve: é assim que o uso é medido. No OpenRouter, um mercado que dá acesso a centenas de modelos por uma conta só, os modelos abertos saíram de cerca de 30% dos tokens no fim de 2025 para 78% na semana de 23/11/2026. No dinheiro, a virada não veio: na mesma semana, eles tinham 29% do gasto. Os outros gráficos mostram a programação, de onde vêm os abertos, o preço, o risco e uma comparação com 1473.</p>
+<p class="analogia">Como no dia a dia: a bula do remédio. Cada gráfico traz o "cuidado ao ler". Aqui, o principal: o OpenRouter não é o mundo todo, e quem usa o Claude ou o ChatGPT direto no site deles não entra nessa conta.</p>
+<ul class="chips"><li>fonte e data em cada gráfico</li><li>medido, fato, fala ou projeto de lei</li><li>em português, inglês e espanhol</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan c2" data-cena="4"><div class="ctl"><span>O calendário de 2027</span><button data-btn="" type="button">Pausar</button></div>
+<svg viewBox="0 0 300 56" role="img" aria-label="Linha do tempo de 2027 com as datas para conferir: 31 de março, 30 de junho e 31 de dezembro">
+<path class="lt" d="M14 22h272"/><text class="d" x="14" y="50">jan 2027</text><text class="d" x="286" y="50" text-anchor="end">dez</text>
+<g data-at="1"><circle class="pin" cx="80" cy="22" r="7"/><text class="d" x="80" y="42" text-anchor="middle">31/03</text></g>
+<g data-at="2"><circle class="pin" cx="148" cy="22" r="7"/><text class="d" x="148" y="42" text-anchor="middle">30/06</text></g>
+<g data-at="3"><circle class="pin" cx="279" cy="22" r="7"/><text class="d" x="262" y="42" text-anchor="middle">31/12</text></g>
+</svg>
+<ol class="sn">
+<li data-at="1"><b>31/03</b><span>O TRACE Act andou na comissão do Congresso?</span></li>
+<li data-at="2"><b>30/06</b><span>Surgiu um projeto de regra federal de IA acima das leis dos estados?</span></li>
+<li data-at="2"><b>30/06</b><span>O melhor aberto ficou a menos de 4 meses do fechado em ataque cibernético?</span></li>
+<li data-at="3"><b>31/12</b><span>Os abertos seguem acima da metade do uso no OpenRouter?</span></li>
+<li data-at="3"><b>31/12</b><span>Os abertos ficaram à frente da Anthropic no gasto com programação?</span></li>
+<li data-at="3"><b>31/12</b><span>A Anthropic está na bolsa, com preço abaixo de US$ 0,82 por milhão de tokens?</span></li>
+</ol>
+<p class="vere" data-at="4"><span class="sim">✓ confirma</span><span class="nao">✗ derruba</span><span>só com o link da fonte</span></p></div>
+<div class="jl-txt">
+<p class="num">Parte 2</p>
+<h3>Sinais para conferir</h3>
+<p class="bom">6 apostas para 2027, cada uma com a data e com o que a confirma ou a derruba.</p>
+<p>Previsão sem data não dá para cobrar. Cada sinal diz o que olhar, a página onde conferir e o dia em que o dado já deve ter saído: 31/03/2027 para o projeto de lei, 30/06/2027 para a regra federal e para a distância no risco, 31/12/2027 para o uso, a programação e a Anthropic na bolsa. Na data, a IA abre a página e mostra o trecho; o resultado só é registrado com o link da fonte.</p>
+<p class="analogia">Como no dia a dia: a garantia com data na nota fiscal. No dia marcado, você confere. Sem a nota, não há o que cobrar.</p>
+<ul class="chips"><li>data para conferir</li><li>confirma ou derruba</li><li>só com o link da fonte</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan c3" data-cena="10" data-ms="550"><div class="ctl"><span>Exemplo: a dona de uma loja</span><button data-btn="" type="button">Pausar</button></div>
+<ul class="pb">
+<li data-at="1"><span>Usa um provedor só?</span><b class="r">sim</b><i>+2</i></li>
+<li data-at="2"><span>Manda dados sensíveis para fora?</span><b class="r">sim</b><i>+1,5</i></li>
+<li data-at="3"><span>O trabalho para se a IA recusar?</span><b class="r">sim</b><i>+1,5</i></li>
+<li data-at="4"><span>Tem segunda conta pronta?</span><b class="r">não</b><i>+1,5</i></li>
+<li data-at="5"><span>Já testou um modelo aberto?</span><b class="r">não</b><i>+1</i></li>
+<li data-at="6"><span>Sabe quanto custaria rodar um aberto?</span><b class="r">não</b><i>+1</i></li>
+<li data-at="7"><span>Guarda os pedidos fora da IA?</span><b class="k">sim</b><i>0</i></li>
+<li data-at="8"><span>Sabe o que para se a IA parar?</span><b class="r">não</b><i>+0,5</i></li>
+</ul>
+<div class="med" aria-hidden="true"><span data-at="1" style="width:20%"></span><span data-at="2" style="width:15%"></span><span data-at="3" style="width:15%"></span><span data-at="4" style="width:15%"></span><span data-at="5" style="width:10%"></span><span data-at="6" style="width:10%"></span><span data-at="8" style="width:5%"></span></div>
+<p class="pbn" data-at="9">Nota <b>9,0</b> de 10: dependência alta</p>
+<p class="pba" data-at="10">Ação 1: escolher um segundo provedor e fazer nele, esta semana, uma tarefa que já faz no primeiro.</p></div>
+<div class="jl-txt">
+<p class="num">Parte 3</p>
+<h3>Plano B</h3>
+<p class="bom">Quanto do seu trabalho para se uma porta fechar.</p>
+<p>São 8 perguntas de sim ou não. Cada resposta que aumenta a sua dependência soma pontos: usar um provedor só vale 2; mandar dados sensíveis para fora, parar se a IA recusar e não ter segunda conta valem 1,5 cada; não ter testado um modelo aberto, não saber o custo e não guardar os seus pedidos valem 1 cada; não saber o que para vale 0,5. A nota vai de 0 (você tem para onde ir) a 10 (se uma porta fechar, você para), e o kit diz as até 3 ações mais urgentes, com o que fazer em cada uma.</p>
+<p class="analogia">Como no dia a dia: o estepe do carro. Ninguém espera furar o pneu, mas quem não tem estepe fica parado no acostamento.</p>
+<ul class="chips"><li>8 perguntas</li><li>nota de 0 a 10</li><li>até 3 ações</li></ul>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>Gráficos com fonte</th><th>Sinais para conferir</th><th>Plano B</th></tr></thead>
+<tbody>
+<tr><th>Responde</th><td>o que aconteceu em 2026?</td><td>o que olhar em 2027?</td><td>quanto eu dependo de uma IA?</td></tr>
+<tr><th>O que traz</th><td>7 gráficos com fonte, data e cuidado ao ler</td><td>6 apostas com data, o que confirma e o que derruba</td><td>8 perguntas, nota de 0 a 10 e até 3 ações</td></tr>
+<tr><th>Quem faz</th><td>você lê</td><td>a IA abre a fonte; você confirma</td><td>você responde; o programa soma</td></tr>
+<tr><th>Quando</th><td>hoje</td><td>31/03, 30/06 e 31/12/2027</td><td>hoje</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Questões importantes</p>
+<h2>Três perguntas antes de tomar partido</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>A IA aberta é um perigo ou uma salvação?</h3>
+<p class="sub">As duas coisas, e as duas foram medidas por quem não vende modelo aberto. O governo britânico mediu o risco. O Hugging Face, o site de onde se baixa IA aberta, contou como ela salvou uma investigação.</p>
+<figure class="q-img"><img alt="Gráfico: o melhor modelo aberto ficava de 6 a 10 meses atrás do fechado em ataque cibernético na maior parte de 2025, de 4 a 7 meses em julho de 2026 e 4,5 meses em dezembro de 2026" height="561" loading="lazy" src="assets/g-distancia.jpg" width="1200"/></figure>
+<div class="duas">
+<div class="bloco">
+<h3>O risco que o governo britânico mediu</h3>
+<p>Em 08/12/2026, o AI Security Institute (AISI), do governo britânico, mediu que o Kimi K3.1 Pro, modelo aberto da chinesa Moonshot, iguala o Claude Mythos 5 nos testes de ataque cibernético, cerca de 4,5 meses depois dele. Numa rede simulada, ele ataca sozinho redes pequenas e não recusou nenhuma tarefa de ataque.</p>
+<p class="medido">O mesmo AISI diz que modelos abertos trazem benefícios reais, e que, depois de publicado, a trava pode ser removida e o modelo não pode ser recolhido.</p>
+</div>
+<div class="bloco">
+<h3>O caso do Hugging Face</h3>
+<p>Em relatório de 16/07/2026, o Hugging Face contou que sofreu uma invasão feita por agentes de IA. As travas dos modelos pagos bloquearam a investigação, porque não distinguem quem responde ao ataque de quem ataca. A análise foi feita com o GLM-5.2, modelo aberto, no próprio servidor, e os dados do atacante não saíram de casa.</p>
+<p class="medido">A lição deles: ter um modelo capaz que você roda na sua estrutura, testado antes do problema. E eles mesmos dizem que isso não é um argumento contra as travas dos modelos pagos.</p>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> a chave mestra do prédio. Ela abre a porta para o bombeiro e para o ladrão. Ninguém proíbe a chave; a briga é sobre quem pode tirar cópia.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>Isso vai virar lei? Quem escreve as regras?</h3>
+<p class="sub">Por enquanto, não é lei. O TRACE Act (H.R. 11301) é um projeto apresentado em 09/12/2026 na Câmara dos EUA. E, na mesma semana, vieram fatos que vale a pena ver lado a lado.</p>
+<figure class="q-img"><img alt="Gráfico que compara 1473, quando um copista pediu ao governo de Veneza para fechar as gráficas, com a semana de dezembro de 2026 em que vieram a medição do risco, o projeto de lei e a Pessoa do Ano da TIME" height="864" loading="lazy" src="assets/g-1473-2026.jpg" width="1200"/></figure>
+<div class="duas">
+<div class="bloco">
+<h3>O que o projeto pede, e o que ele não é</h3>
+<ul class="lista sim">
+<li><div><strong>Pede identificação de quem baixa</strong><span>as plataformas que oferecem para download modelos ligados a uma "entidade estrangeira de interesse", como a China, teriam de coletar dados de quem baixa.</span></div></li>
+<li><div><strong>Não é lei</strong><span>é projeto. O sinal para conferir é 31/03/2027: se ele andou na comissão.</span></div></li>
+<li><div><strong>Não vale para todo modelo aberto</strong><span>só para os ligados a essa "entidade estrangeira de interesse".</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Fatos lado a lado, sem acusação</h3>
+<ul class="lista">
+<li><div><strong>10/12/2026</strong><span>a TIME escolhe Dario Amodei, CEO da Anthropic (que faz o Claude), como Pessoa do Ano.</span></div></li>
+<li><div><strong>A dona da revista</strong><span>a TIME é de Marc Benioff; a Salesforce, empresa dele, investe na Anthropic.</span></div></li>
+<li><div><strong>Outubro de 2026</strong><span>no documento para investidores da abertura de capital, a Anthropic lista a concorrência dos modelos abertos entre os riscos.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> o caderno da portaria. Hoje, o porteiro não anota quem leva cópia da chave. O projeto quer que ele anote quem leva a chave de um certo fornecedor. A proposta ainda está em discussão no condomínio, e não vale para todas as chaves.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>3</span>Aberto é sempre mais barato?</h3>
+<p class="sub">Não. O preço caiu em todo laboratório em 2026, e um modelo aberto chegou a custar mais que um fechado. E rodar um modelo aberto em casa tem o custo da máquina.</p>
+<figure class="q-img"><img alt="Gráfico de preço por milhão de tokens em outubro de 2026: o Kimi K3, aberto, custava em média US$ 0,66, mais que o GPT-6.1 Sol, fechado, a US$ 0,53" height="387" loading="lazy" src="assets/g-preco.jpg" width="1200"/></figure>
+<div class="duas">
+<div class="bloco">
+<h3>O que os preços mostram</h3>
+<ul class="lista sim">
+<li><div><strong>Aberto acima do fechado</strong><span>em outubro de 2026, o Kimi K3 (aberto) custava em média US$ 0,66 por milhão de tokens; o GPT-6.1 Sol (fechado), US$ 0,53.</span></div></li>
+<li><div><strong>Todos caíram</strong><span>de 05/01 a 09/11/2026, a DeepSeek foi de US$ 0,34 para US$ 0,03 e a Anthropic, de US$ 2,72 para US$ 0,82: 70% a menos.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O custo de rodar em casa</h3>
+<ul class="lista">
+<li><div><strong>Máquina com placa de vídeo</strong><span>rodar um modelo aberto grande pede um computador com placa de vídeo (GPU), ou um provedor que cobra pelo uso.</span></div></li>
+<li><div><strong>Faça a conta antes</strong><span>quantos tokens você usa por mês e quanto isso custaria num provedor ou numa máquina sua. O pedido abaixo manda a IA mostrar o tamanho, a máquina e o custo, com fonte, antes de baixar qualquer coisa.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> a receita publicada. Ler é de graça, mas cozinhar pede fogão, gás e tempo. Às vezes sai mais caro do que pedir o prato pronto.</p>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de começar</p>
+<h2>O que você precisa ter, e o que o kit não promete</h2>
+<p class="sub"><strong>Só quer ler?</strong> Não precisa de nada: as três partes estão nesta página, no celular ou no computador.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Você precisa de</h3>
+<ul class="lista sim">
+<li><div><strong>O Claude Code ou o Codex, para o jeito mais fácil.</strong><span>São IAs que mexem em arquivos e rodam programas no seu computador, sempre pedindo licença. Elas trabalham pela sua assinatura.</span></div></li>
+<li><div><strong>Um computador com Python 3.9 ou mais novo.</strong><span>Python é a linguagem em que o kit foi escrito. Quase sempre já vem no Linux; no Mac e no Windows pode ser preciso instalar, e a sua IA faz isso com o seu sim. Os testes do kit passaram em Linux, com Python 3.12, em 16/12/2026.</span></div></li>
+<li><div><strong>Nada mais.</strong><span>O kit é grátis, não usa internet nem IA para funcionar e não pede conta em nenhum serviço.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O kit não promete</h3>
+<ul class="lista">
+<li><div><strong>Adivinhar o futuro.</strong><span>Os sinais são apostas com data. Na data, a fonte diz se aconteceu.</span></div></li>
+<li><div><strong>Dizer qual IA você deve usar.</strong><span>Ele mede a sua dependência e sugere o próximo passo; a escolha é sua.</span></div></li>
+<li><div><strong>Instalar um modelo aberto.</strong><span>Ele não baixa nem roda modelo nenhum. Para isso, você precisa saber antes o custo de máquina.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">Na prática</p>
+<h2>Para começar, cole este pedido na sua IA</h2>
+<ol class="tres">
+<li><p>Abra o Claude Code ou o Codex numa pasta sua.</p></li>
+<li><p>Cole o pedido. A IA baixa o kit, roda os testes e faz as 8 perguntas do plano B, uma por vez.</p></li>
+<li><p>Responda sim ou não. Leia a sua nota, as ações mais urgentes e o primeiro passo de cada uma.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>O texto é para a IA. Você não precisa entender, só copiar.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
+</div>
+<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/ia-aberta-na-mira e siga o PROMPT.md dele, passo a passo. Antes de tudo, me explique em linguagem simples o que o kit faz e o que ele não faz. Baixe o kit numa pasta minha e rode os testes; se algum falhar, pare e me mostre. Me faça as 8 perguntas do plano B, uma por uma, e espere a minha resposta (sim ou não) a cada uma; não responda por mim. Depois me explique a nota e as ações mais urgentes, com o primeiro passo de hoje para cada uma. Mostre quais sinais já dá para conferir e, para cada um, o trecho da fonte e o link; só registre o resultado com o meu sim. Regras: não estime número; se não achar na fonte, diga "não achei". Não acuse ninguém: fatos ficam lado a lado, com fonte. Projeto de lei não é lei: diga sempre em que fase está. Não baixe, não instale e não rode nenhum modelo de IA sem o meu sim; antes, me diga o tamanho, a máquina (placa de vídeo, memória) e o custo por mês, com a fonte de cada número.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Leia as três partes acima. Para o plano B, a parte 3 mostra as perguntas e o peso de cada resposta: some os pontos e veja a sua nota.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: o kit é uma pasta de arquivos. O repositório é <a href="https://github.com/inematds/ia-aberta-na-mira" target="_blank" rel="noopener">github.com/inematds/ia-aberta-na-mira</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/inematds/ia-aberta-na-mira/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/inematds/ia-aberta-na-mira/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+</div>
+</div></div></section>
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Vídeos</p>
+<h2>Veja o projeto em vídeo</h2>
+<!-- VIDEOS:INICIO -->
+<!-- VIDEOS:FIM -->
+</div></section>
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Os números principais, com fonte e data</h2>
+<div class="numeros">
+<div class="numero"><b>78%</b><span>dos tokens do OpenRouter foram para modelos abertos na semana de 23/11/2026. No fim de 2025, eram cerca de 30%.</span></div>
+<div class="numero"><b>29%</b><span>do gasto em dólar no OpenRouter, na mesma semana. Muito uso, pouco dinheiro.</span></div>
+<div class="numero"><b>83%</b><span>dos tokens abertos foram de laboratórios chineses, de dezembro de 2025 a 09/11/2026. Sete dos dez maiores laboratórios de modelos abertos são da China.</span></div>
+<div class="numero"><b>4,5 meses</b><span>depois do Claude Mythos 5, o Kimi K3.1 Pro, aberto, chegou ao mesmo nível em ataque cibernético, segundo o governo britânico (08/12/2026).</span></div>
+</div>
+<p class="sub" style="font-size:.93rem">Fontes: OpenRouter, State of AI 2026 (dados até 30/11/2026); AI Security Institute, do governo britânico (08/12/2026). Cada número do kit, com o trecho e a data de leitura, está no arquivo de dados do repositório.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Perguntas</p>
+<h2>Perguntas antes de começar</h2>
+<div class="faq">
+<details><summary>Preciso programar?</summary><p>Não. Para ler, nada. Para fazer o plano B com a IA, você copia o pedido e responde sim ou não.</p></details>
+<details><summary>Custa alguma coisa?</summary><p>O kit é grátis e aberto. Ele não usa internet nem IA para funcionar. Se você usar a IA para rodar, ela trabalha pela sua assinatura do Claude ou do Codex.</p></details>
+<details><summary>O kit baixa ou roda algum modelo de IA?</summary><p>Não. Ele só orienta. Rodar um modelo aberto grande pede máquina com placa de vídeo (GPU) ou um provedor que cobra pelo uso; antes de baixar qualquer coisa, saiba o custo.</p></details>
+<details><summary>Os 78% valem para o mundo todo?</summary><p>Não. É o uso dentro do OpenRouter. Quem usa o Claude ou o ChatGPT direto no site deles não entra nessa conta. Por isso cada gráfico traz o "cuidado ao ler".</p></details>
+<details><summary>Este guia é contra a Anthropic ou a favor da China?</summary><p>Nem um nem outro. Os fatos aparecem lado a lado, com fonte, e o guia mostra o risco e o benefício. Ninguém aqui é acusado de nada.</p></details>
+<details><summary>Quando eu volto aqui?</summary><p>Em 31/03/2027, o primeiro sinal, o do projeto de lei, já dá para conferir. O pedido faz a IA mostrar quais sinais já venceram.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>Se a sua IA principal parasse amanhã, quanto do seu trabalho parava junto?</h2>
+<p>O guia e o kit IA aberta na mira são grátis no inema.club, direto na internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a></div>
+<p class="tresv"><a href="https://github.com/inematds/ia-aberta-na-mira/blob/main/dados.json" target="_blank" rel="noopener">Os números com fonte</a><a href="https://github.com/inematds/ia-aberta-na-mira/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a><a href="https://github.com/inematds/ia-aberta-na-mira" target="_blank" rel="noopener">O kit no GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Rodapé">
+    <span>IA aberta na mira · kit do INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/ia-aberta-na-mira" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema escuro", "copiado": "Copiado", "avisoCopiado": "Pedido copiado.", "selecione": "Selecione o texto e copie", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='ia-aberta-na-mira-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>

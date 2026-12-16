@@ -1,4 +1,6 @@
-# Open-weight AI in the crosshairs
+# Open models in the crosshairs
+
+[![Open models in the crosshairs](guia/assets/banner-en.jpg)](https://inematds.github.io/ia-aberta-na-mira/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -21,6 +23,10 @@ Open Claude Code or Codex in a folder of your own and paste in the prompt from [
 **Just want to read?** The [guide](https://inematds.github.io/ia-aberta-na-mira/guia/en/) works in your browser without any installation.
 
 **Want to build your own?** [PLAYBOOK.md](PLAYBOOK.md) takes you from an empty folder to a working kit.
+
+## In practice: where to download
+
+There is no installer: the kit is a folder of files. The repository is **https://github.com/inematds/ia-aberta-na-mira**. If you don't want to install anything, read it all in the [guide](https://inematds.github.io/ia-aberta-na-mira/guia/en/), including the Plan B questions and how much each answer counts.
 
 ## The 7 charts
 

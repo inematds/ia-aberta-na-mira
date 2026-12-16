@@ -1,5 +1,7 @@
 # IA aberta na mira
 
+[![IA aberta na mira](guia/assets/banner.jpg)](https://inematds.github.io/ia-aberta-na-mira/guia/)
+
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
@@ -21,6 +23,10 @@ Abra o Claude Code ou o Codex numa pasta sua e cole o pedido do [PROMPT.md](PROM
 **Quer só ler?** O [guia](https://inematds.github.io/ia-aberta-na-mira/guia/) funciona no navegador, sem instalar nada.
 
 **Quer construir o seu?** O [PLAYBOOK.md](PLAYBOOK.md) vai da pasta vazia ao kit pronto.
+
+## Na prática: onde baixar
+
+Não há instalador: o kit é uma pasta de arquivos. O repositório é **https://github.com/inematds/ia-aberta-na-mira**. Quem não quer instalar nada lê tudo no [guia](https://inematds.github.io/ia-aberta-na-mira/guia/), inclusive as perguntas do plano B e o peso de cada resposta.
 
 ## Os 7 gráficos
 
