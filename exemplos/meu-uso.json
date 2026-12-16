@@ -1,0 +1,13 @@
+{
+ "perfil": "Exemplo: dona de pequena empresa que faz atendimento, propostas e contratos numa IA paga só",
+ "respostas": {
+  "so_um_provedor": "sim",
+  "dados_sensiveis": "sim",
+  "para_se_recusar": "sim",
+  "segunda_conta": "nao",
+  "testou_aberto": "nao",
+  "sabe_custo": "nao",
+  "guarda_pedidos": "sim",
+  "sabe_o_que_para": "nao"
+ }
+}

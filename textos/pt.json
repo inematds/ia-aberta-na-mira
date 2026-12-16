@@ -1,0 +1,152 @@
+{
+ "ui": {
+  "titulo": "IA aberta na mira: os dados de 2026",
+  "aviso": "Conteúdo educativo. Projeto de lei não é lei. Ninguém aqui é acusado de nada: os fatos aparecem lado a lado, com fonte e data.",
+  "mostra": "O que mostra:",
+  "cuidado": "Cuidado ao ler:",
+  "tabela": "Ver os números em tabela",
+  "fonte": "Fonte",
+  "lido": "Lido em",
+  "dados_ate": "Dados até",
+  "semana": "Semana",
+  "sem_data": "sem data na página",
+  "tipo": "Tipo",
+  "MEDIDO": "Medido",
+  "PROJETO_DE_LEI": "Projeto de lei",
+  "FALA": "Fala",
+  "FATO": "Fato",
+  "confirma": "Confirma se",
+  "derruba": "Derruba se",
+  "para_conferir": "já dá para conferir"
+ },
+ "meses": ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"],
+ "rotulos": {
+  "abertos": "Modelos abertos",
+  "un_aberta-tokens": "% dos tokens do OpenRouter, por semana",
+  "un_aberta-gasto": "% do gasto em dólar do OpenRouter, por semana",
+  "m_fim2025": "fim de 2025",
+  "m_passou50": "1ª vez acima da metade",
+  "m_marco": "março",
+  "m_nov09": "09/11",
+  "m_nov23": "23/11",
+  "m_ate_marco": "até março",
+  "m_jul_antes": "julho",
+  "m_jul_depois": "Kimi K3",
+  "tres": "Moonshot + Z.ai + DeepSeek",
+  "un_codigo": "% do gasto em programação, média móvel de 4 semanas",
+  "pais": "País",
+  "pais_China": "China",
+  "pais_EUA": "EUA",
+  "per_completo": "De dezembro de 2025 a 09/11/2026",
+  "per_ultimas8": "Últimas 8 semanas (21/09 a 09/11/2026)",
+  "china_soma": "{n} de {total} são da China, com {pct} dos tokens abertos",
+  "un_china": "% dos tokens de modelos abertos",
+  "aberto": "aberto",
+  "fechado": "fechado",
+  "outubro": "Preço médio em outubro de 2026",
+  "un_preco": "US$ por 1 milhão de tokens (preço efetivo médio)",
+  "queda": "Queda",
+  "de_a": "{a} a {b}",
+  "meses_u": "meses",
+  "f_2025": "Maior parte de 2025",
+  "f_jul2026": "Julho de 2026",
+  "f_kimi": "Kimi K3.1 Pro × Claude Mythos 5 (medido em 08/12/2026)",
+  "un_distancia": "Meses atrás do melhor modelo fechado, em ataque cibernético",
+  "lado_1473": "Veneza, 1473–1474",
+  "lado_2026": "Fim de 2026",
+  "q_depois": "Depois",
+  "quando": "Quando",
+  "o_que": "O que aconteceu",
+  "e_strata": "O frade copista Filippo de Strata escreve ao Doge Nicolò Marcello pedindo para fechar as gráficas. Para ele, a imprensa era a desonra da escrita.",
+  "e_doge": "O Doge não atende o pedido.",
+  "e_veneza": "Veneza vira um dos maiores centros de livros impressos da Europa.",
+  "e_78": "Os modelos abertos chegam a 78% dos tokens do OpenRouter (semana de 23/11).",
+  "e_aisi": "O instituto de segurança de IA do governo britânico (AISI) mede um modelo aberto chinês igual a um fechado em ataque cibernético.",
+  "e_trace": "Projeto de lei nos EUA (TRACE Act) quer identificar quem baixa modelos ligados a uma \"entidade estrangeira de interesse\", como a China. Não é lei.",
+  "e_time": "A revista TIME escolhe Dario Amodei, CEO da Anthropic (que faz o Claude), como Pessoa do Ano."
+ },
+ "graficos": {
+  "aberta-tokens": {
+   "nome": "Abertos no uso",
+   "conclusao": "Os modelos abertos saíram de cerca de 30% para 78% dos tokens do OpenRouter em um ano.",
+   "sub": "Parte dos modelos de pesos abertos nos tokens do OpenRouter, por semana, de 01/12/2025 a 23/11/2026",
+   "mostra": "Token é o pedaço de texto que a IA lê ou escreve: é assim que o uso é medido. Modelo de pesos abertos é aquele cujo arquivo é publicado, e qualquer um pode baixar, rodar e mudar. No relatório de 2025, eles estavam em cerca de 30% dos tokens. Passaram da metade pela primeira vez em fevereiro de 2026, caíram a 31% em março, voltaram à maioria no fim de abril e chegaram a 73% na semana de 09/11 e a 78% na de 23/11/2026.",
+   "cuidado": "É o uso dentro do OpenRouter, um mercado que dá acesso a centenas de modelos por uma conta só. Não é o mundo todo: quem usa o Claude ou o ChatGPT direto no site deles não entra nessa conta."
+  },
+  "aberta-gasto": {
+   "nome": "Abertos no dinheiro",
+   "conclusao": "No dinheiro, a virada não veio: os abertos ficaram perto de 10% do gasto até março e chegaram a 29%.",
+   "sub": "Parte dos modelos de pesos abertos no gasto em dólar do OpenRouter, por semana, de 01/12/2025 a 23/11/2026",
+   "mostra": "No gasto, os abertos ficaram perto de 10% até março. Em julho, com o lançamento do Kimi K3, da chinesa Moonshot, foram de 15% a 29% em duas semanas. Na semana de 23/11/2026, tinham 78% dos tokens e 29% do dinheiro.",
+   "cuidado": "Muito uso com pouco dinheiro quer dizer que o token aberto sai, em média, mais barato. Não quer dizer que todo modelo aberto seja barato: veja o gráfico de preço."
+  },
+  "codigo": {
+   "nome": "Programação",
+   "conclusao": "No gasto com programação, três laboratórios abertos foram de 4% para 34% e encostaram na Anthropic, que tinha 39%.",
+   "sub": "Parte de cada um no gasto com programação no OpenRouter, média móvel de 4 semanas",
+   "mostra": "Na semana de 01/12/2025, Moonshot, Z.ai e DeepSeek, três laboratórios chineses de modelos abertos, somavam 4% do gasto em programação. Na de 09/11/2026, somavam 34% (Moonshot 13%, Z.ai 12% e DeepSeek 9%). A Anthropic, que faz o Claude, tinha 39% e ainda era a maior. Em janeiro, ela chegou a 76%.",
+   "cuidado": "Na última semana do relatório (23/11/2026), na mesma média, os três somaram 34,6% e a Anthropic 34,2%: menos de meio ponto de diferença. Por isso o sinal para conferir é o próximo relatório, com a mesma medida."
+  },
+  "china": {
+   "nome": "De onde vêm os abertos",
+   "conclusao": "Sete dos dez maiores laboratórios de modelos abertos são chineses: 83% dos tokens abertos no período e 87% nas últimas 8 semanas.",
+   "sub": "Os dez maiores laboratórios de modelos abertos por tokens no OpenRouter, com o país de cada um",
+   "mostra": "Dos dez maiores laboratórios de modelos abertos, sete são da China: DeepSeek, Z.ai, Xiaomi, MiniMax, Moonshot, Tencent e Qwen. Juntos, ficaram com 83% dos tokens abertos de dezembro de 2025 a 09/11/2026 e com 87% nas 8 semanas de 21/09 a 09/11/2026.",
+   "cuidado": "São os maiores entre os laboratórios de modelos ABERTOS, não entre todos. E onde o modelo foi feito é diferente de onde ele roda: depois que os pesos são publicados, qualquer provedor pode servir o modelo, inclusive fora da China."
+  },
+  "preco": {
+   "nome": "Preço",
+   "conclusao": "O preço caiu em todo laboratório, mas aberto não é sinônimo de barato: o Kimi K3 custava mais que o GPT-6.1 Sol.",
+   "sub": "Preço efetivo médio por 1 milhão de tokens pagos, semana de 05/01/2026 e semana de 09/11/2026",
+   "mostra": "Preço efetivo é o que se pagou de fato, já contando descontos e o cache (texto repetido que a IA reaproveita mais barato). De 05/01 a 09/11/2026, a DeepSeek caiu de US$ 0,34 para US$ 0,03. A Anthropic caiu de US$ 2,72 para US$ 0,82, 70% a menos. A Moonshot foi de US$ 0,63 para US$ 0,44 e o Google, de US$ 0,72 para US$ 0,52.",
+   "cuidado": "Aberto não é sinônimo de barato. Em outubro de 2026, o Kimi K3 (aberto) custava em média US$ 0,66 por milhão de tokens, mais que o GPT-6.1 Sol (fechado), a US$ 0,53."
+  },
+  "distancia": {
+   "nome": "A distância no risco",
+   "conclusao": "O melhor modelo aberto fica poucos meses atrás do fechado em ataque cibernético, e essa distância encolheu.",
+   "sub": "Quantos meses o melhor modelo aberto fica atrás do melhor fechado em testes de ataque cibernético, segundo o governo britânico (AISI)",
+   "mostra": "O AISI é o instituto de segurança de IA do governo britânico. Ele testa os modelos em redes simuladas. Na maior parte de 2025, o melhor modelo aberto ficava de 6 a 10 meses atrás. Em julho de 2026, de 4 a 7. Em 08/12/2026, o AISI mediu o Kimi K3.1 Pro, aberto, da chinesa Moonshot, igual ao Claude Mythos 5 nesses testes, cerca de 4,5 meses depois do lançamento dele. O Kimi não recusou nenhuma tarefa de ataque.",
+   "cuidado": "O mesmo AISI diz que modelos abertos trazem benefícios reais: rodar no seu servidor, adaptar e pesquisar. E diz que, depois de publicado, a trava pode ser removida e o modelo não pode ser recolhido. São testes em rede simulada, sem defensores de verdade."
+  },
+  "1473-2026": {
+   "nome": "1473 e 2026",
+   "conclusao": "Em 1473, um copista pediu para fechar as gráficas e o Doge não fez nada; em dezembro de 2026, a pergunta voltou: quem escreve as regras da IA aberta?",
+   "sub": "Duas épocas lado a lado. A comparação é nossa, não das fontes",
+   "mostra": "Em 1473–1474, o frade copista Filippo de Strata escreveu ao Doge Nicolò Marcello pedindo para fechar as gráficas. Ele defendia o próprio ganha-pão. O Doge não atendeu, e Veneza virou um dos maiores centros de livros impressos da Europa. Em dezembro de 2026, numa semana: o governo britânico mediu o risco (08/12), um projeto de lei nos EUA pediu identificação de quem baixa modelos ligados à China (09/12) e a TIME escolheu o CEO da Anthropic como Pessoa do Ano (10/12).",
+   "cuidado": "O TRACE Act (H.R. 11301) é projeto, não lei, e só vale para modelos ligados a uma \"entidade estrangeira de interesse\". A TIME é de Marc Benioff, e a Salesforce, empresa dele, investe na Anthropic: são dois fatos lado a lado, não uma acusação."
+  }
+ },
+ "plano_b": {
+  "titulo": "Plano B: quanto do seu trabalho depende de UMA IA paga?",
+  "intro": "Responda sim ou não. A nota vai de 0 (você tem saída) a 10 (se uma porta fechar, você para).",
+  "nota": "Sua nota de dependência",
+  "nivel_baixo": "Baixa: você já tem para onde ir.",
+  "nivel_medio": "Média: dá para trabalhar, mas um fechamento iria doer.",
+  "nivel_alto": "Alta: hoje, uma porta fechada para o seu trabalho.",
+  "acoes": "As 3 ações mais urgentes",
+  "nada": "Nenhuma ação urgente: revise as respostas daqui a 3 meses.",
+  "aviso": "Este kit não baixa nem roda modelo nenhum: ele só orienta. Rodar um modelo aberto grande pede máquina com placa de vídeo (GPU) ou um provedor que cobre pelo uso. Antes de baixar qualquer coisa, saiba o custo de máquina.",
+  "pergunta": "Responda (sim/não)",
+  "invalida": "Resposta não entendida. Use sim ou não.",
+  "perguntas": {
+   "so_um_provedor": "O seu trabalho com IA passa por um provedor só (uma empresa)?",
+   "dados_sensiveis": "Você manda dados sensíveis (clientes, contratos, saúde, senhas) para uma IA fora da sua empresa?",
+   "para_se_recusar": "Se a IA recusar o seu pedido ou sair do ar, o seu trabalho para?",
+   "testou_aberto": "Você já testou um modelo aberto numa tarefa real sua, por um provedor ou na sua máquina?",
+   "sabe_custo": "Você sabe quanto custaria rodar um modelo aberto no volume que você usa?",
+   "segunda_conta": "Você tem uma segunda conta ou provedor pronto para usar amanhã?",
+   "guarda_pedidos": "Os seus pedidos, instruções e arquivos de contexto estão guardados fora da plataforma da IA?",
+   "sabe_o_que_para": "Você tem a lista das tarefas que param se a sua IA principal parar?"
+  },
+  "acoes_por_pergunta": {
+   "so_um_provedor": "Escolha um segundo provedor e faça nele, esta semana, uma tarefa que você já faz no primeiro.",
+   "dados_sensiveis": "Separe o que é sensível. Para isso, use uma IA que roda num servidor seu ou num provedor com contrato que proíba guardar os dados.",
+   "para_se_recusar": "Escreva o passo a passo manual da tarefa mais importante, para ela não parar se a IA recusar ou cair.",
+   "testou_aberto": "Teste um modelo aberto por um provedor (sem instalar nada) em uma tarefa real e compare o resultado.",
+   "sabe_custo": "Faça a conta: quantos tokens você usa por mês e quanto isso custaria num modelo aberto por provedor ou numa máquina com GPU.",
+   "segunda_conta": "Crie a segunda conta agora, com forma de pagamento e um teste feito. No dia do problema, não dá tempo.",
+   "guarda_pedidos": "Copie os seus pedidos, instruções e arquivos de contexto para uma pasta sua, com cópia de segurança.",
+   "sabe_o_que_para": "Liste as tarefas que dependem da IA e marque quais param no mesmo dia se ela parar."
+  }
+ }
+}

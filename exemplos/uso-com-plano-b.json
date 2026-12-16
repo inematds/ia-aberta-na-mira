@@ -1,0 +1,13 @@
+{
+ "perfil": "Exemplo: dev que usa dois provedores e já testou um modelo aberto, mas não fez a conta do custo",
+ "respostas": {
+  "so_um_provedor": "nao",
+  "dados_sensiveis": "nao",
+  "para_se_recusar": "sim",
+  "segunda_conta": "sim",
+  "testou_aberto": "sim",
+  "sabe_custo": "nao",
+  "guarda_pedidos": "sim",
+  "sabe_o_que_para": "sim"
+ }
+}

@@ -1,0 +1,1405 @@
+{
+ "titulo": "IA aberta na mira: os dados",
+ "lido_em": "2026-12-16",
+ "aviso": "Conteúdo educativo. Projeto de lei não é lei. Ninguém aqui é acusado de nada: fatos aparecem lado a lado, com fonte.",
+ "tipos": {
+  "MEDIDO": "número medido e publicado pela fonte",
+  "PROJETO_DE_LEI": "proposta apresentada, ainda não votada: não é lei",
+  "FALA": "o que alguém escreveu ou disse",
+  "FATO": "acontecimento registrado pela fonte"
+ },
+ "nomes_com_numero": [
+  "Kimi K3.1 Pro",
+  "Kimi K3",
+  "GPT-6.1 Sol",
+  "Claude Mythos 5",
+  "Mythos 5",
+  "GLM-5.2",
+  "H.R. 11301",
+  "State of AI 2026",
+  "Fig. IV.1",
+  "Fig. IV.2",
+  "Fig. IV.7",
+  "Fig. V.7",
+  "SB 53"
+ ],
+ "fontes": [
+  {
+   "id": "or-iv1",
+   "nome": "OpenRouter, State of AI 2026, Fig. IV.1",
+   "publicado": "2026-12",
+   "dados_ate": "2026-11-30",
+   "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.1",
+   "onde": "Fig. IV.1 'Open-weight share of tokens and spend' (série semanal, sem modelos 'stealth'); texto: 'Open-weight models handled 73% of tokens in the week of November 9 (78% by the week of November 23)'; 'In last year's report, we wrote that open-weight models had reached an equilibrium at roughly 30% of tokens'; 'Open-weight models hovered near 10% of spend through March before nearly doubling in two weeks in July, from 15% to 29%'",
+   "lido_em": "2026-12-16"
+  },
+  {
+   "id": "or-iv2",
+   "nome": "OpenRouter, State of AI 2026, Fig. IV.2",
+   "publicado": "2026-12",
+   "dados_ate": "2026-11-30",
+   "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.2",
+   "onde": "Fig. IV.2 (tabela por laboratório, com bandeira do país); texto: 'Seven of the top ten open-weight labs by tokens are based in China. Together they accounted for 83% of open-weight tokens over the full period and 87% in the last eight weeks'",
+   "lido_em": "2026-12-16"
+  },
+  {
+   "id": "or-iv7",
+   "nome": "OpenRouter, State of AI 2026, Fig. IV.7",
+   "publicado": "2026-12",
+   "dados_ate": "2026-11-30",
+   "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.7",
+   "onde": "Fig. IV.7, aba Spend (gasto em programação por laboratório, média móvel de 4 semanas); texto: 'In the week of November 9, Moonshot AI (13%), Z.ai (12%), and DeepSeek (9%) captured a combined 34% of coding spend, up from 4% in the week of December 1, 2025'; 'Anthropic took 76% of coding spend in the week of January 19'",
+   "lido_em": "2026-12-16"
+  },
+  {
+   "id": "or-v7",
+   "nome": "OpenRouter, State of AI 2026, Fig. V.7",
+   "publicado": "2026-12",
+   "dados_ate": "2026-11-30",
+   "url": "https://openrouter.ai/state-of-ai/2026#fig-V.7",
+   "onde": "Fig. V.7 'Each lab saw prices fall for different reasons': preço efetivo médio por 1 milhão de tokens pagos, semana de 05/01/2026 × semana de 09/11/2026",
+   "lido_em": "2026-12-16"
+  },
+  {
+   "id": "or-texto",
+   "nome": "OpenRouter, State of AI 2026, parte IV (texto)",
+   "publicado": "2026-12",
+   "dados_ate": "2026-11-30",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "onde": "'In October, a million tokens on Kimi K3 averaged $0.66 (blended effective rate), more than OpenAI's GPT-6.1 Sol at $0.53'",
+   "lido_em": "2026-12-16"
+  },
+  {
+   "id": "aisi",
+   "nome": "AI Security Institute (governo britânico), Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "publicado": "2026-12-08",
+   "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "onde": "'In July, we estimated that this gap was 4–7 months, down from 6–10 months through most of 2025'; 'Kimi K3.1 Pro was released around four and a half months after Claude Mythos 5, and its open weights followed about two weeks later'; 'Kimi K3.1 Pro did not refuse any of our tasks'; 'once a model is released, its safeguards can be removed and it cannot be recalled'",
+   "lido_em": "2026-12-16"
+  },
+  {
+   "id": "hf",
+   "nome": "Hugging Face, Security incident disclosure - July 2026",
+   "publicado": "2026-07-16",
+   "url": "https://huggingface.co/blog/security-incident-july-2026",
+   "onde": "as travas dos modelos pagos por API bloquearam a análise do ataque; a análise foi feita com o GLM-5.2 (aberto, da Z.ai) no próprio servidor",
+   "lido_em": "2026-12-16"
+  },
+  {
+   "id": "quiver",
+   "nome": "Quiver Quantitative, H.R. 11301 (TRACE Act)",
+   "publicado": "2026-12-09",
+   "url": "https://www.quiverquant.com/bills/119/hr-11301",
+   "onde": "projeto de lei na Câmara dos EUA: plataformas que oferecem para download modelos ligados a uma 'entidade estrangeira de interesse' teriam de coletar identificação de quem baixa",
+   "lido_em": "2026-12-16"
+  },
+  {
+   "id": "abc7",
+   "nome": "ABC7 News, Dario Amodei é a Pessoa do Ano 2026 da TIME",
+   "publicado": "2026-12-10",
+   "url": "https://abc7news.com/story/anthropic-ceo-san-francisco-native-dario-amodei-named-times-2026-person-year/20142185/",
+   "onde": "anúncio da TIME em 10/12/2026",
+   "lido_em": "2026-12-16"
+  },
+  {
+   "id": "officechai",
+   "nome": "OfficeChai, TIME e Salesforce",
+   "publicado": "2026-12",
+   "url": "https://officechai.com/ai/time-owner-marc-benioff-had-invested-50-million-in-anthropic-before-naming-ceo-dario-amodei-man-of-the-year-article-written-by-anthropic-linked-journalist/",
+   "onde": "a TIME pertence a Marc Benioff; a Salesforce Ventures investiu na Anthropic (desde 2023). Fonte secundária: usamos só os dois fatos, sem a interpretação do título",
+   "lido_em": "2026-12-16"
+  },
+  {
+   "id": "cbs-s1",
+   "nome": "CBS News, Anthropic IPO filing lists AI risks",
+   "publicado": "2026-10",
+   "url": "https://www.cbsnews.com/news/anthropic-ipo-filing-ai-risks/",
+   "onde": "registro (S-1) da abertura de capital na SEC em outubro de 2026, com a lista de riscos",
+   "lido_em": "2026-12-16"
+  },
+  {
+   "id": "hoi",
+   "nome": "History of Information, Filippo de Strata",
+   "publicado": "s/d",
+   "url": "https://www.historyofinformation.com/detail.php?entryid=4741",
+   "onde": "o frade copista Filippo de Strata escreve ao Doge Nicolò Marcello (1473–1474) contra a imprensa",
+   "lido_em": "2026-12-16"
+  },
+  {
+   "id": "engelsberg",
+   "nome": "Engelsberg Ideas, The war against printing",
+   "publicado": "s/d",
+   "url": "https://engelsbergideas.com/essays/the-war-against-printing/",
+   "onde": "o Doge não atendeu; Veneza virou um dos maiores centros de livros impressos da Europa",
+   "lido_em": "2026-12-16"
+  }
+ ],
+ "graficos": [
+  {
+   "id": "aberta-tokens",
+   "tipo": [
+    "MEDIDO"
+   ],
+   "fontes": [
+    "or-iv1"
+   ],
+   "conclusao": "Os modelos abertos saíram de cerca de 30% para 78% dos tokens do OpenRouter em um ano.",
+   "unidade": "% dos tokens (semana)",
+   "equilibrio_2025": 30,
+   "marcas": [
+    {
+     "semana": "2025-12-01",
+     "k": "m_fim2025",
+     "rotulo": 30,
+     "aprox": true,
+     "valor": 30.52
+    },
+    {
+     "semana": "2026-02-16",
+     "k": "m_passou50",
+     "valor": 51.65
+    },
+    {
+     "semana": "2026-03-30",
+     "k": "m_marco",
+     "valor": 30.88
+    },
+    {
+     "semana": "2026-11-09",
+     "k": "m_nov09",
+     "valor": 72.51
+    },
+    {
+     "semana": "2026-11-23",
+     "k": "m_nov23",
+     "valor": 78.1
+    }
+   ],
+   "serie": [
+    {
+     "semana": "2025-12-01",
+     "pct": 30.52
+    },
+    {
+     "semana": "2025-12-08",
+     "pct": 36.63
+    },
+    {
+     "semana": "2025-12-15",
+     "pct": 38.29
+    },
+    {
+     "semana": "2025-12-22",
+     "pct": 43.85
+    },
+    {
+     "semana": "2025-12-29",
+     "pct": 44.13
+    },
+    {
+     "semana": "2026-01-05",
+     "pct": 39.37
+    },
+    {
+     "semana": "2026-01-12",
+     "pct": 35.84
+    },
+    {
+     "semana": "2026-01-19",
+     "pct": 39.96
+    },
+    {
+     "semana": "2026-01-26",
+     "pct": 39.34
+    },
+    {
+     "semana": "2026-02-02",
+     "pct": 44.82
+    },
+    {
+     "semana": "2026-02-09",
+     "pct": 48.37
+    },
+    {
+     "semana": "2026-02-16",
+     "pct": 51.65
+    },
+    {
+     "semana": "2026-02-23",
+     "pct": 49.51
+    },
+    {
+     "semana": "2026-03-02",
+     "pct": 47.84
+    },
+    {
+     "semana": "2026-03-09",
+     "pct": 46.91
+    },
+    {
+     "semana": "2026-03-16",
+     "pct": 42.97
+    },
+    {
+     "semana": "2026-03-23",
+     "pct": 40.26
+    },
+    {
+     "semana": "2026-03-30",
+     "pct": 30.88
+    },
+    {
+     "semana": "2026-04-06",
+     "pct": 41.74
+    },
+    {
+     "semana": "2026-04-13",
+     "pct": 40.6
+    },
+    {
+     "semana": "2026-04-20",
+     "pct": 46.09
+    },
+    {
+     "semana": "2026-04-27",
+     "pct": 54.84
+    },
+    {
+     "semana": "2026-05-04",
+     "pct": 53.3
+    },
+    {
+     "semana": "2026-05-11",
+     "pct": 49.11
+    },
+    {
+     "semana": "2026-05-18",
+     "pct": 49.35
+    },
+    {
+     "semana": "2026-05-25",
+     "pct": 49.13
+    },
+    {
+     "semana": "2026-06-01",
+     "pct": 55.29
+    },
+    {
+     "semana": "2026-06-08",
+     "pct": 57.05
+    },
+    {
+     "semana": "2026-06-15",
+     "pct": 58.48
+    },
+    {
+     "semana": "2026-06-22",
+     "pct": 54.21
+    },
+    {
+     "semana": "2026-06-29",
+     "pct": 58.94
+    },
+    {
+     "semana": "2026-07-06",
+     "pct": 65.38
+    },
+    {
+     "semana": "2026-07-13",
+     "pct": 68.57
+    },
+    {
+     "semana": "2026-07-20",
+     "pct": 66.5
+    },
+    {
+     "semana": "2026-07-27",
+     "pct": 67.42
+    },
+    {
+     "semana": "2026-08-03",
+     "pct": 63.74
+    },
+    {
+     "semana": "2026-08-10",
+     "pct": 63.34
+    },
+    {
+     "semana": "2026-08-17",
+     "pct": 68.8
+    },
+    {
+     "semana": "2026-08-24",
+     "pct": 69.33
+    },
+    {
+     "semana": "2026-08-31",
+     "pct": 65.78
+    },
+    {
+     "semana": "2026-09-07",
+     "pct": 60.61
+    },
+    {
+     "semana": "2026-09-14",
+     "pct": 69.23
+    },
+    {
+     "semana": "2026-09-21",
+     "pct": 68.54
+    },
+    {
+     "semana": "2026-09-28",
+     "pct": 66.59
+    },
+    {
+     "semana": "2026-10-05",
+     "pct": 70.18
+    },
+    {
+     "semana": "2026-10-12",
+     "pct": 68.66
+    },
+    {
+     "semana": "2026-10-19",
+     "pct": 71.69
+    },
+    {
+     "semana": "2026-10-26",
+     "pct": 69.73
+    },
+    {
+     "semana": "2026-11-02",
+     "pct": 73.25
+    },
+    {
+     "semana": "2026-11-09",
+     "pct": 72.51
+    },
+    {
+     "semana": "2026-11-16",
+     "pct": 74.6
+    },
+    {
+     "semana": "2026-11-23",
+     "pct": 78.1
+    }
+   ]
+  },
+  {
+   "id": "aberta-gasto",
+   "tipo": [
+    "MEDIDO"
+   ],
+   "fontes": [
+    "or-iv1"
+   ],
+   "conclusao": "No dinheiro, a virada não veio: os abertos ficaram perto de 10% do gasto até março e chegaram a 29%.",
+   "unidade": "% do gasto (semana)",
+   "perto_de_ate_marco": 10,
+   "marcas": [
+    {
+     "semana": "2026-03-30",
+     "k": "m_ate_marco",
+     "rotulo": 10,
+     "aprox": true,
+     "valor": 11.6
+    },
+    {
+     "semana": "2026-07-13",
+     "k": "m_jul_antes",
+     "valor": 15.41
+    },
+    {
+     "semana": "2026-07-27",
+     "k": "m_jul_depois",
+     "valor": 29.38
+    },
+    {
+     "semana": "2026-11-23",
+     "k": "m_nov23",
+     "valor": 29.41
+    }
+   ],
+   "serie": [
+    {
+     "semana": "2025-12-01",
+     "pct": 9.11
+    },
+    {
+     "semana": "2025-12-08",
+     "pct": 10.19
+    },
+    {
+     "semana": "2025-12-15",
+     "pct": 9.46
+    },
+    {
+     "semana": "2025-12-22",
+     "pct": 10.04
+    },
+    {
+     "semana": "2025-12-29",
+     "pct": 10.45
+    },
+    {
+     "semana": "2026-01-05",
+     "pct": 8.4
+    },
+    {
+     "semana": "2026-01-12",
+     "pct": 6.6
+    },
+    {
+     "semana": "2026-01-19",
+     "pct": 9.19
+    },
+    {
+     "semana": "2026-01-26",
+     "pct": 12.18
+    },
+    {
+     "semana": "2026-02-02",
+     "pct": 11.35
+    },
+    {
+     "semana": "2026-02-09",
+     "pct": 11.01
+    },
+    {
+     "semana": "2026-02-16",
+     "pct": 12.76
+    },
+    {
+     "semana": "2026-02-23",
+     "pct": 11.96
+    },
+    {
+     "semana": "2026-03-02",
+     "pct": 11.14
+    },
+    {
+     "semana": "2026-03-09",
+     "pct": 10.91
+    },
+    {
+     "semana": "2026-03-16",
+     "pct": 10.09
+    },
+    {
+     "semana": "2026-03-23",
+     "pct": 11.19
+    },
+    {
+     "semana": "2026-03-30",
+     "pct": 11.6
+    },
+    {
+     "semana": "2026-04-06",
+     "pct": 12.7
+    },
+    {
+     "semana": "2026-04-13",
+     "pct": 12.49
+    },
+    {
+     "semana": "2026-04-20",
+     "pct": 12.95
+    },
+    {
+     "semana": "2026-04-27",
+     "pct": 14.31
+    },
+    {
+     "semana": "2026-05-04",
+     "pct": 14.96
+    },
+    {
+     "semana": "2026-05-11",
+     "pct": 14.42
+    },
+    {
+     "semana": "2026-05-18",
+     "pct": 14.11
+    },
+    {
+     "semana": "2026-05-25",
+     "pct": 13.03
+    },
+    {
+     "semana": "2026-06-01",
+     "pct": 14.86
+    },
+    {
+     "semana": "2026-06-08",
+     "pct": 13.84
+    },
+    {
+     "semana": "2026-06-15",
+     "pct": 18.2
+    },
+    {
+     "semana": "2026-06-22",
+     "pct": 16.57
+    },
+    {
+     "semana": "2026-06-29",
+     "pct": 16.97
+    },
+    {
+     "semana": "2026-07-06",
+     "pct": 16.75
+    },
+    {
+     "semana": "2026-07-13",
+     "pct": 15.41
+    },
+    {
+     "semana": "2026-07-20",
+     "pct": 22.79
+    },
+    {
+     "semana": "2026-07-27",
+     "pct": 29.38
+    },
+    {
+     "semana": "2026-08-03",
+     "pct": 26.34
+    },
+    {
+     "semana": "2026-08-10",
+     "pct": 22.95
+    },
+    {
+     "semana": "2026-08-17",
+     "pct": 26.22
+    },
+    {
+     "semana": "2026-08-24",
+     "pct": 30.09
+    },
+    {
+     "semana": "2026-08-31",
+     "pct": 29.45
+    },
+    {
+     "semana": "2026-09-07",
+     "pct": 28.01
+    },
+    {
+     "semana": "2026-09-14",
+     "pct": 26.68
+    },
+    {
+     "semana": "2026-09-21",
+     "pct": 26.9
+    },
+    {
+     "semana": "2026-09-28",
+     "pct": 25.42
+    },
+    {
+     "semana": "2026-10-05",
+     "pct": 26.76
+    },
+    {
+     "semana": "2026-10-12",
+     "pct": 27.85
+    },
+    {
+     "semana": "2026-10-19",
+     "pct": 26.92
+    },
+    {
+     "semana": "2026-10-26",
+     "pct": 27.94
+    },
+    {
+     "semana": "2026-11-02",
+     "pct": 31.5
+    },
+    {
+     "semana": "2026-11-09",
+     "pct": 27.94
+    },
+    {
+     "semana": "2026-11-16",
+     "pct": 28.7
+    },
+    {
+     "semana": "2026-11-23",
+     "pct": 29.41
+    }
+   ]
+  },
+  {
+   "id": "codigo",
+   "tipo": [
+    "MEDIDO"
+   ],
+   "fontes": [
+    "or-iv7"
+   ],
+   "conclusao": "No gasto com programação, três laboratórios abertos foram de 4% para 34% e encostaram na Anthropic, que tinha 39%.",
+   "unidade": "% do gasto em programação (média móvel de 4 semanas)",
+   "tres_abertos": [
+    "Moonshot AI",
+    "Z.ai",
+    "DeepSeek"
+   ],
+   "marcas": [
+    {
+     "semana": "2025-12-01",
+     "k": "m_inicio",
+     "valor": {
+      "anthropic": 64.38,
+      "tres": 4.04
+     }
+    },
+    {
+     "semana": "2026-01-19",
+     "k": "m_jan",
+     "valor": {
+      "anthropic": 75.63,
+      "tres": 3.17
+     }
+    },
+    {
+     "semana": "2026-11-09",
+     "k": "m_nov09",
+     "valor": {
+      "anthropic": 38.94,
+      "tres": 34.27
+     }
+    },
+    {
+     "semana": "2026-11-23",
+     "k": "m_nov23",
+     "valor": {
+      "anthropic": 34.25,
+      "tres": 34.63
+     }
+    }
+   ],
+   "serie": [
+    {
+     "semana": "2025-12-01",
+     "anthropic": 64.38,
+     "moonshot": 0.65,
+     "zai": 1.55,
+     "deepseek": 1.83,
+     "tres": 4.04
+    },
+    {
+     "semana": "2025-12-08",
+     "anthropic": 63.04,
+     "moonshot": 0.73,
+     "zai": 1.26,
+     "deepseek": 1.31,
+     "tres": 3.3
+    },
+    {
+     "semana": "2025-12-15",
+     "anthropic": 62.2,
+     "moonshot": 0.74,
+     "zai": 1.18,
+     "deepseek": 1.08,
+     "tres": 3.0
+    },
+    {
+     "semana": "2025-12-22",
+     "anthropic": 62.91,
+     "moonshot": 0.67,
+     "zai": 1.3,
+     "deepseek": 1.0,
+     "tres": 2.97
+    },
+    {
+     "semana": "2025-12-29",
+     "anthropic": 62.99,
+     "moonshot": 0.67,
+     "zai": 1.37,
+     "deepseek": 0.73,
+     "tres": 2.77
+    },
+    {
+     "semana": "2026-01-05",
+     "anthropic": 68.01,
+     "moonshot": 0.59,
+     "zai": 1.51,
+     "deepseek": 0.68,
+     "tres": 2.78
+    },
+    {
+     "semana": "2026-01-12",
+     "anthropic": 74.04,
+     "moonshot": 0.44,
+     "zai": 1.53,
+     "deepseek": 0.61,
+     "tres": 2.58
+    },
+    {
+     "semana": "2026-01-19",
+     "anthropic": 75.63,
+     "moonshot": 0.4,
+     "zai": 2.0,
+     "deepseek": 0.77,
+     "tres": 3.17
+    },
+    {
+     "semana": "2026-01-26",
+     "anthropic": 74.55,
+     "moonshot": 1.51,
+     "zai": 2.51,
+     "deepseek": 0.78,
+     "tres": 4.8
+    },
+    {
+     "semana": "2026-02-02",
+     "anthropic": 71.72,
+     "moonshot": 2.42,
+     "zai": 2.73,
+     "deepseek": 0.88,
+     "tres": 6.03
+    },
+    {
+     "semana": "2026-02-09",
+     "anthropic": 68.15,
+     "moonshot": 3.11,
+     "zai": 3.17,
+     "deepseek": 0.95,
+     "tres": 7.24
+    },
+    {
+     "semana": "2026-02-16",
+     "anthropic": 65.04,
+     "moonshot": 3.71,
+     "zai": 3.6,
+     "deepseek": 0.73,
+     "tres": 8.04
+    },
+    {
+     "semana": "2026-02-23",
+     "anthropic": 64.36,
+     "moonshot": 2.97,
+     "zai": 3.66,
+     "deepseek": 0.67,
+     "tres": 7.3
+    },
+    {
+     "semana": "2026-03-02",
+     "anthropic": 58.63,
+     "moonshot": 2.36,
+     "zai": 3.8,
+     "deepseek": 0.54,
+     "tres": 6.7
+    },
+    {
+     "semana": "2026-03-09",
+     "anthropic": 55.64,
+     "moonshot": 2.1,
+     "zai": 4.33,
+     "deepseek": 0.5,
+     "tres": 6.93
+    },
+    {
+     "semana": "2026-03-16",
+     "anthropic": 56.71,
+     "moonshot": 1.86,
+     "zai": 3.9,
+     "deepseek": 0.53,
+     "tres": 6.29
+    },
+    {
+     "semana": "2026-03-23",
+     "anthropic": 57.77,
+     "moonshot": 1.71,
+     "zai": 4.42,
+     "deepseek": 0.55,
+     "tres": 6.68
+    },
+    {
+     "semana": "2026-03-30",
+     "anthropic": 61.39,
+     "moonshot": 1.84,
+     "zai": 5.68,
+     "deepseek": 0.64,
+     "tres": 8.16
+    },
+    {
+     "semana": "2026-04-06",
+     "anthropic": 61.21,
+     "moonshot": 1.68,
+     "zai": 7.55,
+     "deepseek": 0.68,
+     "tres": 9.91
+    },
+    {
+     "semana": "2026-04-13",
+     "anthropic": 61.91,
+     "moonshot": 1.46,
+     "zai": 9.6,
+     "deepseek": 0.71,
+     "tres": 11.77
+    },
+    {
+     "semana": "2026-04-20",
+     "anthropic": 63.06,
+     "moonshot": 2.26,
+     "zai": 9.6,
+     "deepseek": 0.82,
+     "tres": 12.68
+    },
+    {
+     "semana": "2026-04-27",
+     "anthropic": 63.09,
+     "moonshot": 3.03,
+     "zai": 8.99,
+     "deepseek": 1.52,
+     "tres": 13.54
+    },
+    {
+     "semana": "2026-05-04",
+     "anthropic": 63.39,
+     "moonshot": 3.35,
+     "zai": 7.28,
+     "deepseek": 2.77,
+     "tres": 13.4
+    },
+    {
+     "semana": "2026-05-11",
+     "anthropic": 60.86,
+     "moonshot": 3.64,
+     "zai": 5.41,
+     "deepseek": 3.97,
+     "tres": 13.03
+    },
+    {
+     "semana": "2026-05-18",
+     "anthropic": 59.83,
+     "moonshot": 2.94,
+     "zai": 4.54,
+     "deepseek": 4.92,
+     "tres": 12.4
+    },
+    {
+     "semana": "2026-05-25",
+     "anthropic": 61.78,
+     "moonshot": 2.01,
+     "zai": 3.77,
+     "deepseek": 5.32,
+     "tres": 11.1
+    },
+    {
+     "semana": "2026-06-01",
+     "anthropic": 63.44,
+     "moonshot": 1.76,
+     "zai": 3.13,
+     "deepseek": 5.72,
+     "tres": 10.61
+    },
+    {
+     "semana": "2026-06-08",
+     "anthropic": 67.49,
+     "moonshot": 1.64,
+     "zai": 2.95,
+     "deepseek": 6.02,
+     "tres": 10.61
+    },
+    {
+     "semana": "2026-06-15",
+     "anthropic": 67.45,
+     "moonshot": 1.58,
+     "zai": 4.83,
+     "deepseek": 6.61,
+     "tres": 13.02
+    },
+    {
+     "semana": "2026-06-22",
+     "anthropic": 66.39,
+     "moonshot": 1.43,
+     "zai": 6.9,
+     "deepseek": 6.21,
+     "tres": 14.55
+    },
+    {
+     "semana": "2026-06-29",
+     "anthropic": 65.68,
+     "moonshot": 1.32,
+     "zai": 9.21,
+     "deepseek": 5.34,
+     "tres": 15.87
+    },
+    {
+     "semana": "2026-07-06",
+     "anthropic": 63.45,
+     "moonshot": 1.15,
+     "zai": 12.1,
+     "deepseek": 4.51,
+     "tres": 17.76
+    },
+    {
+     "semana": "2026-07-13",
+     "anthropic": 64.16,
+     "moonshot": 1.35,
+     "zai": 13.16,
+     "deepseek": 3.23,
+     "tres": 17.74
+    },
+    {
+     "semana": "2026-07-20",
+     "anthropic": 58.68,
+     "moonshot": 3.18,
+     "zai": 14.59,
+     "deepseek": 3.8,
+     "tres": 21.57
+    },
+    {
+     "semana": "2026-07-27",
+     "anthropic": 50.18,
+     "moonshot": 7.04,
+     "zai": 15.97,
+     "deepseek": 5.33,
+     "tres": 28.34
+    },
+    {
+     "semana": "2026-08-03",
+     "anthropic": 41.05,
+     "moonshot": 10.05,
+     "zai": 15.81,
+     "deepseek": 7.02,
+     "tres": 32.89
+    },
+    {
+     "semana": "2026-08-10",
+     "anthropic": 36.83,
+     "moonshot": 11.51,
+     "zai": 15.69,
+     "deepseek": 8.41,
+     "tres": 35.61
+    },
+    {
+     "semana": "2026-08-17",
+     "anthropic": 34.49,
+     "moonshot": 12.08,
+     "zai": 14.69,
+     "deepseek": 9.72,
+     "tres": 36.5
+    },
+    {
+     "semana": "2026-08-24",
+     "anthropic": 35.09,
+     "moonshot": 10.45,
+     "zai": 14.33,
+     "deepseek": 9.9,
+     "tres": 34.67
+    },
+    {
+     "semana": "2026-08-31",
+     "anthropic": 35.92,
+     "moonshot": 9.43,
+     "zai": 15.42,
+     "deepseek": 9.25,
+     "tres": 34.09
+    },
+    {
+     "semana": "2026-09-07",
+     "anthropic": 29.71,
+     "moonshot": 9.24,
+     "zai": 16.3,
+     "deepseek": 9.35,
+     "tres": 34.89
+    },
+    {
+     "semana": "2026-09-14",
+     "anthropic": 26.18,
+     "moonshot": 8.07,
+     "zai": 17.51,
+     "deepseek": 8.44,
+     "tres": 34.02
+    },
+    {
+     "semana": "2026-09-21",
+     "anthropic": 25.67,
+     "moonshot": 7.39,
+     "zai": 17.9,
+     "deepseek": 7.89,
+     "tres": 33.18
+    },
+    {
+     "semana": "2026-09-28",
+     "anthropic": 25.44,
+     "moonshot": 7.32,
+     "zai": 16.81,
+     "deepseek": 7.9,
+     "tres": 32.03
+    },
+    {
+     "semana": "2026-10-05",
+     "anthropic": 28.17,
+     "moonshot": 7.32,
+     "zai": 16.33,
+     "deepseek": 9.04,
+     "tres": 32.69
+    },
+    {
+     "semana": "2026-10-12",
+     "anthropic": 32.97,
+     "moonshot": 8.11,
+     "zai": 15.51,
+     "deepseek": 9.11,
+     "tres": 32.72
+    },
+    {
+     "semana": "2026-10-19",
+     "anthropic": 36.79,
+     "moonshot": 8.77,
+     "zai": 14.23,
+     "deepseek": 9.19,
+     "tres": 32.2
+    },
+    {
+     "semana": "2026-10-26",
+     "anthropic": 38.6,
+     "moonshot": 9.69,
+     "zai": 13.74,
+     "deepseek": 9.7,
+     "tres": 33.13
+    },
+    {
+     "semana": "2026-11-02",
+     "anthropic": 38.84,
+     "moonshot": 12.4,
+     "zai": 12.33,
+     "deepseek": 8.94,
+     "tres": 33.68
+    },
+    {
+     "semana": "2026-11-09",
+     "anthropic": 38.94,
+     "moonshot": 13.33,
+     "zai": 11.67,
+     "deepseek": 9.26,
+     "tres": 34.27
+    },
+    {
+     "semana": "2026-11-16",
+     "anthropic": 36.41,
+     "moonshot": 13.85,
+     "zai": 11.29,
+     "deepseek": 9.54,
+     "tres": 34.68
+    },
+    {
+     "semana": "2026-11-23",
+     "anthropic": 34.25,
+     "moonshot": 14.44,
+     "zai": 10.46,
+     "deepseek": 9.72,
+     "tres": 34.63
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "tipo": [
+    "MEDIDO"
+   ],
+   "fontes": [
+    "or-iv2"
+   ],
+   "conclusao": "Sete dos dez maiores laboratórios de modelos abertos são chineses: 83% dos tokens abertos no período e 87% nas últimas 8 semanas.",
+   "unidade": "% dos tokens de modelos abertos",
+   "periodos": {
+    "completo": {
+     "legenda_fonte": "DEC 2025–NOV 9",
+     "semanas": null,
+     "linhas": [
+      {
+       "lab": "DeepSeek",
+       "pais": "China",
+       "tokens": 46.1
+      },
+      {
+       "lab": "Z.ai",
+       "pais": "China",
+       "tokens": 16.48
+      },
+      {
+       "lab": "NVIDIA",
+       "pais": "EUA",
+       "tokens": 7.63
+      },
+      {
+       "lab": "Xiaomi",
+       "pais": "China",
+       "tokens": 5.89
+      },
+      {
+       "lab": "MiniMax",
+       "pais": "China",
+       "tokens": 5.57
+      },
+      {
+       "lab": "Moonshot AI",
+       "pais": "China",
+       "tokens": 4.12
+      },
+      {
+       "lab": "Tencent",
+       "pais": "China",
+       "tokens": 2.93
+      },
+      {
+       "lab": "Qwen",
+       "pais": "China",
+       "tokens": 2.33
+      },
+      {
+       "lab": "OpenAI",
+       "pais": "EUA",
+       "tokens": 1.76
+      },
+      {
+       "lab": "Google",
+       "pais": "EUA",
+       "tokens": 1.43
+      }
+     ],
+     "n_china": 7,
+     "n_total": 10,
+     "soma_china": 83.42
+    },
+    "ultimas8": {
+     "legenda_fonte": "WEEKS OF SEP 21–NOV 9",
+     "semanas": 8,
+     "linhas": [
+      {
+       "lab": "DeepSeek",
+       "pais": "China",
+       "tokens": 54.99
+      },
+      {
+       "lab": "Z.ai",
+       "pais": "China",
+       "tokens": 17.57
+      },
+      {
+       "lab": "NVIDIA",
+       "pais": "EUA",
+       "tokens": 7.25
+      },
+      {
+       "lab": "Xiaomi",
+       "pais": "China",
+       "tokens": 4.84
+      },
+      {
+       "lab": "Moonshot AI",
+       "pais": "China",
+       "tokens": 3.29
+      },
+      {
+       "lab": "MiniMax",
+       "pais": "China",
+       "tokens": 3.19
+      },
+      {
+       "lab": "Qwen",
+       "pais": "China",
+       "tokens": 1.86
+      },
+      {
+       "lab": "Tencent",
+       "pais": "China",
+       "tokens": 1.67
+      },
+      {
+       "lab": "Google",
+       "pais": "EUA",
+       "tokens": 0.87
+      },
+      {
+       "lab": "Poolside",
+       "pais": "EUA",
+       "tokens": 0.68
+      }
+     ],
+     "n_china": 7,
+     "n_total": 10,
+     "soma_china": 87.41
+    }
+   }
+  },
+  {
+   "id": "preco",
+   "tipo": [
+    "MEDIDO"
+   ],
+   "fontes": [
+    "or-v7",
+    "or-texto"
+   ],
+   "conclusao": "O preço caiu em todo laboratório, mas aberto não é sinônimo de barato: o Kimi K3 custava mais que o GPT-6.1 Sol.",
+   "unidade": "US$ por 1 milhão de tokens pagos (preço efetivo médio)",
+   "laboratorios": [
+    "DeepSeek",
+    "Anthropic",
+    "Moonshot",
+    "Google"
+   ],
+   "abertos": [
+    "DeepSeek",
+    "Moonshot"
+   ],
+   "semanas": [
+    "2026-01-05",
+    "2026-11-09"
+   ],
+   "precos": [
+    {
+     "lab": "DeepSeek",
+     "aberto": true,
+     "antes": 0.34,
+     "depois": 0.03,
+     "queda_pct": 90.1
+    },
+    {
+     "lab": "Anthropic",
+     "aberto": false,
+     "antes": 2.72,
+     "depois": 0.82,
+     "queda_pct": 70.0
+    },
+    {
+     "lab": "Moonshot",
+     "aberto": true,
+     "antes": 0.63,
+     "depois": 0.44,
+     "queda_pct": 30.4
+    },
+    {
+     "lab": "Google",
+     "aberto": false,
+     "antes": 0.72,
+     "depois": 0.52,
+     "queda_pct": 27.1
+    }
+   ],
+   "modelos_outubro": [
+    {
+     "modelo": "Kimi K3",
+     "aberto": true,
+     "usd": 0.66
+    },
+    {
+     "modelo": "GPT-6.1 Sol",
+     "aberto": false,
+     "usd": 0.53
+    }
+   ]
+  },
+  {
+   "id": "distancia",
+   "tipo": [
+    "MEDIDO"
+   ],
+   "fontes": [
+    "aisi"
+   ],
+   "conclusao": "O melhor modelo aberto fica poucos meses atrás do fechado em ataque cibernético, e essa distância encolheu.",
+   "unidade": "meses atrás do melhor modelo fechado (estimativa do AISI em testes de ataque cibernético)",
+   "faixas": [
+    {
+     "k": "f_2025",
+     "min": 6,
+     "max": 10
+    },
+    {
+     "k": "f_jul2026",
+     "min": 4,
+     "max": 7
+    },
+    {
+     "k": "f_kimi",
+     "min": 4.5,
+     "max": 4.5
+    }
+   ],
+   "nota": "4,5 meses é a distância entre os lançamentos do Kimi K3.1 Pro e do Claude Mythos 5; os pesos abertos saíram cerca de duas semanas depois."
+  },
+  {
+   "id": "1473-2026",
+   "tipo": [
+    "FALA",
+    "FATO",
+    "MEDIDO",
+    "PROJETO_DE_LEI"
+   ],
+   "fontes": [
+    "hoi",
+    "engelsberg",
+    "or-iv1",
+    "aisi",
+    "quiver",
+    "abc7"
+   ],
+   "conclusao": "Em 1473, um copista pediu para fechar as gráficas e o Doge não fez nada; em dezembro de 2026, a pergunta voltou: quem escreve as regras da IA aberta?",
+   "lados": [
+    {
+     "k": "lado_1473",
+     "eventos": [
+      {
+       "quando": "1473–1474",
+       "k": "e_strata",
+       "tipo": "FALA",
+       "fonte": "hoi"
+      },
+      {
+       "quando": "1474",
+       "k": "e_doge",
+       "tipo": "FATO",
+       "fonte": "engelsberg"
+      },
+      {
+       "quando": "depois",
+       "k": "e_veneza",
+       "tipo": "FATO",
+       "fonte": "engelsberg"
+      }
+     ]
+    },
+    {
+     "k": "lado_2026",
+     "eventos": [
+      {
+       "quando": "2026-11-23",
+       "k": "e_78",
+       "tipo": "MEDIDO",
+       "fonte": "or-iv1",
+       "valor": 78
+      },
+      {
+       "quando": "2026-12-08",
+       "k": "e_aisi",
+       "tipo": "MEDIDO",
+       "fonte": "aisi"
+      },
+      {
+       "quando": "2026-12-09",
+       "k": "e_trace",
+       "tipo": "PROJETO_DE_LEI",
+       "fonte": "quiver"
+      },
+      {
+       "quando": "2026-12-10",
+       "k": "e_time",
+       "tipo": "FATO",
+       "fonte": "abc7"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "como_ler": "Cada sinal tem uma data NOSSA para conferir ('confere_em'): é o dia em que o dado já deve ter saído, não a data da fonte. 'onde_conferir' é a página para abrir. estado: aberto | aconteceu | nao_aconteceu | mudou.",
+ "tendencias": [
+  {
+   "id": "trace-act-comissao",
+   "grafico": "1473-2026",
+   "confere_em": "2027-03-31",
+   "fontes": [
+    "quiver"
+   ],
+   "onde_conferir": "https://www.quiverquant.com/bills/119/hr-11301",
+   "estado": "aberto",
+   "historico": [],
+   "pt": {
+    "tendencia": "O TRACE Act (H.R. 11301) anda no Congresso dos EUA",
+    "sinal": "A página do projeto mostra audiência ou votação na comissão",
+    "confirma": "teve audiência ou votação na comissão",
+    "derruba": "continua parado, sem nenhuma ação na comissão"
+   },
+   "en": {
+    "tendencia": "The TRACE Act (H.R. 11301) moves forward in the US Congress",
+    "sinal": "The bill's page shows a committee hearing or vote",
+    "confirma": "a committee held a hearing or vote",
+    "derruba": "the bill is still stalled with no committee action"
+   },
+   "es": {
+    "tendencia": "El TRACE Act (H.R. 11301) avanza en el Congreso de EE. UU.",
+    "sinal": "La página del proyecto registra una audiencia o una votación en la comisión",
+    "confirma": "hubo una audiencia o una votación en la comisión",
+    "derruba": "sigue estancado, sin ninguna acción en la comisión"
+   }
+  },
+  {
+   "id": "lei-federal-acima-dos-estados",
+   "grafico": "1473-2026",
+   "confere_em": "2027-06-30",
+   "fontes": [],
+   "onde_conferir": "https://www.congress.gov/",
+   "estado": "aberto",
+   "historico": [],
+   "pt": {
+    "tendencia": "O novo Congresso dos EUA (que começa em janeiro de 2027) cria uma regra federal de IA por cima das leis dos estados",
+    "sinal": "Um projeto de lei federal de IA que passa por cima das leis estaduais é apresentado",
+    "confirma": "um projeto assim foi apresentado, com número e texto públicos",
+    "derruba": "nenhum projeto assim foi apresentado até a data"
+   },
+   "en": {
+    "tendencia": "The new US Congress, which starts in January 2027, creates a federal AI rule that overrides state laws",
+    "sinal": "Someone introduces a federal AI bill that would override state laws",
+    "confirma": "someone introduced such a bill and its number and text are public",
+    "derruba": "no one introduced such a bill by that date"
+   },
+   "es": {
+    "tendencia": "El nuevo Congreso de EE. UU. (que empieza en enero de 2027) crea una norma federal sobre IA que prevalece sobre las leyes estatales",
+    "sinal": "Se presenta un proyecto de ley federal sobre IA que prevalecería sobre las leyes estatales",
+    "confirma": "se presentó un proyecto así, con número y texto públicos",
+    "derruba": "no se presentó ningún proyecto así hasta la fecha"
+   }
+  },
+  {
+   "id": "aberta-acima-da-metade",
+   "grafico": "aberta-tokens",
+   "confere_em": "2027-12-31",
+   "fontes": [
+    "or-iv1"
+   ],
+   "onde_conferir": "https://openrouter.ai/state-of-ai/2026",
+   "estado": "aberto",
+   "historico": [],
+   "pt": {
+    "tendencia": "A IA aberta continua sendo a maior parte do uso no OpenRouter",
+    "sinal": "A parte dos modelos abertos nos tokens, no próximo relatório anual do OpenRouter, com a mesma medida",
+    "confirma": "ficar acima da metade no fim do período",
+    "derruba": "ficar na metade ou abaixo"
+   },
+   "en": {
+    "tendencia": "Open AI continues to account for most use on OpenRouter",
+    "sinal": "The share of tokens from open models in OpenRouter's next annual report, using the same measure",
+    "confirma": "the share is above half at the end of the period",
+    "derruba": "the share is half or less"
+   },
+   "es": {
+    "tendencia": "La IA abierta sigue representando la mayor parte del uso en OpenRouter",
+    "sinal": "El porcentaje de tokens que corresponde a modelos abiertos en el próximo informe anual de OpenRouter, con la misma medida",
+    "confirma": "supera la mitad al final del período",
+    "derruba": "queda en la mitad o por debajo"
+   }
+  },
+  {
+   "id": "codigo-abertos-passam-anthropic",
+   "grafico": "codigo",
+   "confere_em": "2027-12-31",
+   "fontes": [
+    "or-iv7"
+   ],
+   "onde_conferir": "https://openrouter.ai/state-of-ai/2026#fig-IV.7",
+   "estado": "aberto",
+   "historico": [],
+   "pt": {
+    "tendencia": "Os laboratórios abertos ficam à frente da Anthropic no gasto com programação",
+    "sinal": "Moonshot + Z.ai + DeepSeek contra a Anthropic no gasto em programação, média de 4 semanas, no próximo relatório do OpenRouter",
+    "confirma": "os três somados ficam à frente da Anthropic na última semana do relatório",
+    "derruba": "a Anthropic fica à frente dos três somados"
+   },
+   "en": {
+    "tendencia": "Labs that make open models move ahead of Anthropic in coding spending",
+    "sinal": "The 4-week average for coding spending on Moonshot + Z.ai + DeepSeek versus Anthropic in the next OpenRouter report",
+    "confirma": "the three labs together are ahead of Anthropic in the last week of the report",
+    "derruba": "Anthropic is ahead of the three labs combined"
+   },
+   "es": {
+    "tendencia": "Los laboratorios de modelos abiertos superan a Anthropic en el gasto en programación",
+    "sinal": "El gasto en programación de Moonshot + Z.ai + DeepSeek frente al de Anthropic, con un promedio de 4 semanas, en el próximo informe de OpenRouter",
+    "confirma": "los tres juntos superan a Anthropic en la última semana del informe",
+    "derruba": "Anthropic supera a los tres juntos"
+   }
+  },
+  {
+   "id": "distancia-abaixo-de-4-meses",
+   "grafico": "distancia",
+   "confere_em": "2027-06-30",
+   "fontes": [
+    "aisi"
+   ],
+   "onde_conferir": "https://aisi.gov.uk/blog",
+   "estado": "aberto",
+   "historico": [],
+   "pt": {
+    "tendencia": "O modelo aberto chega cada vez mais perto do fechado em ataque cibernético",
+    "sinal": "A próxima estimativa do AISI de quantos meses o melhor modelo aberto fica atrás do fechado",
+    "confirma": "a estimativa ficar abaixo de 4 meses",
+    "derruba": "a estimativa ficar em 4 meses ou mais"
+   },
+   "en": {
+    "tendencia": "The best open model gets closer to the best closed model in cyberattack tests",
+    "sinal": "AISI's next estimate of how many months the best open model trails the best closed model",
+    "confirma": "the estimate is below 4 months",
+    "derruba": "the estimate is 4 months or more"
+   },
+   "es": {
+    "tendencia": "El modelo abierto se acerca cada vez más al cerrado en ciberataques",
+    "sinal": "La próxima estimación del AISI sobre cuántos meses queda atrás el mejor modelo abierto frente al cerrado",
+    "confirma": "la estimación queda por debajo de 4 meses",
+    "derruba": "la estimación queda en 4 meses o más"
+   }
+  },
+  {
+   "id": "anthropic-bolsa-e-preco",
+   "grafico": "preco",
+   "confere_em": "2027-12-31",
+   "fontes": [
+    "cbs-s1",
+    "or-v7"
+   ],
+   "onde_conferir": "https://openrouter.ai/state-of-ai/2026#fig-V.7",
+   "estado": "aberto",
+   "historico": [],
+   "pt": {
+    "tendencia": "A Anthropic abre capital e o preço dos modelos dela segue caindo",
+    "sinal": "As ações da Anthropic na bolsa e o preço efetivo médio dela no próximo relatório do OpenRouter (era US$ 0,82 por milhão de tokens na semana de 09/11/2026)",
+    "confirma": "as ações estão na bolsa e o preço efetivo ficou abaixo de US$ 0,82",
+    "derruba": "a abertura de capital não aconteceu ou o preço efetivo ficou em US$ 0,82 ou mais"
+   },
+   "en": {
+    "tendencia": "Anthropic goes public and the price of its models keeps falling",
+    "sinal": "Whether Anthropic's shares are listed on a stock exchange and what average price users actually paid in the next OpenRouter report. It was $0.82 per million tokens in the week of Nov 9, 2026.",
+    "confirma": "the shares are listed and the price users actually paid fell below $0.82",
+    "derruba": "Anthropic did not go public or the price users actually paid was $0.82 or more"
+   },
+   "es": {
+    "tendencia": "Anthropic sale a bolsa y el precio de sus modelos sigue bajando",
+    "sinal": "Las acciones de Anthropic en bolsa y su precio efectivo promedio en el próximo informe de OpenRouter (era de US$ 0,82 por millón de tokens en la semana del 09/11/2026)",
+    "confirma": "las acciones cotizan en bolsa y el precio efectivo quedó por debajo de US$ 0,82",
+    "derruba": "la salida a bolsa no ocurrió o el precio efectivo quedó en US$ 0,82 o más"
+   }
+  }
+ ]
+}
