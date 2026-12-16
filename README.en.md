@@ -72,7 +72,7 @@ python3 plano_b.py --respostas sim,sim,sim,nao,nao,nao,sim,nao --lang en
 
 python3 conferir.py                          # all 6 signs by date
 python3 conferir.py --vencidos               # only the signs you can already check
-python3 conferir.py --registra trace-act-comissao nao_aconteceu --valor "sem ação" --fonte https://...   # requires a source
+python3 conferir.py --registra trace-act-comissao nao_aconteceu --valor "no action" --fonte https://...   # requires a source
 ```
 
 ### Tests
@@ -104,7 +104,7 @@ The tests check that every chart has a source with a URL and date, every number 
 🧠 Person · ⚙️ Script · 🤖 AI (Claude Code or Codex)
 
 1. 🧠 Download the public JSON from the OpenRouter report (https://openrouter.ai/state-of-ai-2026.json) to a folder of your own.
-2. ⚙️ Run `python3 ferramentas/extrair_openrouter.py <pasta>/state-of-ai-2026.json` to copy only the data series used.
+2. ⚙️ Run `python3 ferramentas/extrair_openrouter.py <folder>/state-of-ai-2026.json` to copy only the data series used.
 3. 🤖 Write or edit the text in `textos/pt.json` using only numbers from `dados.json`.
 4. 🤖 Translate the text into `textos/en.json` and `textos/es.json` (keep the keys the same).
 5. ⚙️ Run `python3 graficos.py --png` to generate the charts.

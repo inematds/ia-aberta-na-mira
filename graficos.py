@@ -361,7 +361,8 @@ def css():
 
 def rodape(c, gid):
     g = c.g[gid]
-    nomes = "; ".join(dict.fromkeys(c.f[i]["nome"].split(",")[0] + f' ({c.data(c.f[i]["publicado"])})' for i in g["fontes"]))
+    # nome_<lang> quando o nome da fonte tem palavra em português (ex.: "governo britânico"; conferência EN, 16/12/2026)
+    nomes = "; ".join(dict.fromkeys(c.f[i].get(f"nome_{c.lang}", c.f[i]["nome"]).split(",")[0] + f' ({c.data(c.f[i]["publicado"])})' for i in g["fontes"]))
     extra = f' {c.ui["dados_ate"]} {c.data("2026-11-30")}.' if any(i.startswith("or-") for i in g["fontes"]) else ""
     tipos = " · ".join(c.ui[x] for x in g["tipo"])
     return f'{c.ui["fonte"]}: {nomes}.{extra} {c.ui["lido"]} {c.data(c.d["lido_em"])}. {tipos}.'

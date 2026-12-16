@@ -16,9 +16,9 @@ Consulta los gráficos explicados y el plan B en el navegador en **https://inema
 
 <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
 
-## Para empezar, pega esta solicitud en tu IA
+## Para empezar, pega esta instrucción en tu IA
 
-Abre Claude Code o Codex en una carpeta tuya y pega la solicitud de [PROMPT.md](PROMPT.md). La IA descarga el kit, ejecuta las pruebas, arma tu plan B con tus respuestas y te muestra qué señales ya puedes verificar.
+Abre Claude Code o Codex en una carpeta tuya y pega la instrucción de [PROMPT.md](PROMPT.md). La IA descarga el kit, ejecuta las pruebas, arma tu plan B con tus respuestas y te muestra qué señales ya puedes verificar.
 
 **¿Solo quieres leer?** La [guía](https://inematds.github.io/ia-aberta-na-mira/guia/es/) funciona en el navegador, sin instalar nada.
 
@@ -72,7 +72,7 @@ python3 plano_b.py --respostas sim,sim,sim,nao,nao,nao,sim,nao --lang en
 
 python3 conferir.py                          # las 6 señales, por fecha
 python3 conferir.py --vencidos               # solo las que ya se pueden verificar
-python3 conferir.py --registra trace-act-comissao nao_aconteceu --valor "sem ação" --fonte https://...   # exige la fuente
+python3 conferir.py --registra trace-act-comissao nao_aconteceu --valor "sin acción" --fonte https://...   # exige la fuente
 ```
 
 ### Pruebas
@@ -96,7 +96,7 @@ Las pruebas comprueban que cada gráfico tenga una fuente con dirección y fecha
 | `ferramentas/extrair_openrouter.py` | copia del JSON público de OpenRouter solo las series que se usan |
 | `exemplos/` | dos perfiles de respuestas del plan B |
 | `saida/` | las imágenes listas, por idioma, y `png/` para video |
-| `PROMPT.md` | la solicitud para tu IA |
+| `PROMPT.md` | la instrucción para tu IA |
 | `PLAYBOOK.md` | de la carpeta vacía al kit |
 
 ## El proceso, de principio a fin
@@ -104,7 +104,7 @@ Las pruebas comprueban que cada gráfico tenga una fuente con dirección y fecha
 Quién hace cada paso — 🧠 persona · ⚙️ script · 🤖 IA (Claude Code o Codex)
 
 1. 🧠 Descarga el JSON público del informe de OpenRouter (https://openrouter.ai/state-of-ai-2026.json) en una carpeta tuya.
-2. ⚙️ Copia solo las series que se usan con `python3 ferramentas/extrair_openrouter.py <pasta>/state-of-ai-2026.json`.
+2. ⚙️ Copia solo las series que se usan con `python3 ferramentas/extrair_openrouter.py <carpeta>/state-of-ai-2026.json`.
 3. 🤖 Escribe o ajusta los textos en `textos/pt.json` usando solo los números que aparecen en `dados.json`.
 4. 🤖 Traduce los textos a `textos/en.json` y `textos/es.json` (las claves se mantienen iguales).
 5. ⚙️ Genera los gráficos con `python3 graficos.py --png`.

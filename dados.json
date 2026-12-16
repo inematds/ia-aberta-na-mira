@@ -72,6 +72,8 @@
   {
    "id": "aisi",
    "nome": "AI Security Institute (governo britânico), Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "nome_en": "AI Security Institute (UK government), Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "nome_es": "AI Security Institute (gobierno británico), Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
    "publicado": "2026-12-08",
    "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
    "onde": "'In July, we estimated that this gap was 4–7 months, down from 6–10 months through most of 2025'; 'Kimi K3.1 Pro was released around four and a half months after Claude Mythos 5, and its open weights followed about two weeks later'; 'Kimi K3.1 Pro did not refuse any of our tasks'; 'once a model is released, its safeguards can be removed and it cannot be recalled'",
