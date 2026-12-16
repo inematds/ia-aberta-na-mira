@@ -367,8 +367,10 @@ def rodape(c, gid):
     return f'{c.ui["fonte"]}: {nomes}.{extra} {c.ui["lido"]} {c.data(c.d["lido_em"])}. {tipos}.'
 
 
-def svg_solto(c, gid, f, modo, larg):
-    """SVG que abre sozinho: título, fonte e data dentro da imagem, cores fixas do tema."""
+def svg_solto(c, gid, f, modo, larg, sub_quadro=None):
+    """SVG que abre sozinho: título, fonte e data dentro da imagem, cores fixas do tema.
+    sub_quadro: no 2º quadro em diante, o rótulo do próprio quadro (ex.: "Preço médio em outubro de 2026")
+    entra no lugar do subtítulo geral, que descreve só o 1º quadro (revisor do guia, 16/12/2026)."""
     cor = CORES[modo]
     m = re.match(r'<svg class="cg" viewBox="0 0 (\d+) ([\d.]+)"[^>]*>(.*)</svg>$', f(larg), re.S)
     w, h, corpo = int(m[1]), float(m[2]), m[3]
@@ -377,7 +379,7 @@ def svg_solto(c, gid, f, modo, larg):
         est = est.replace(f"var({k})", x)
     t = c.t["graficos"][gid]
     tit = quebra(t["conclusao"], larg, 11.6)
-    sub = quebra(t["sub"], larg)
+    sub = quebra(sub_quadro or t["sub"], larg)
     pe = quebra(rodape(c, gid), larg)
     topo = 24 * len(tit) + 18 * len(sub) + 30
     alt = int(topo + h + 18 * len(pe) + 34)
@@ -400,9 +402,10 @@ def gera(lang, so=None):
     dest.mkdir(parents=True, exist_ok=True)
     k = 0
     for gid in ids:
-        for i, (_, f) in enumerate(DESENHO[gid](c)[0]):
+        for i, (cab, f) in enumerate(DESENHO[gid](c)[0]):
+            rot = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", cab)).strip() if i else None
             for modo in CORES:
-                (dest / f"{gid}-{i + 1}-{modo}.svg").write_text(svg_solto(c, gid, f, modo, LARGO), encoding="utf-8")
+                (dest / f"{gid}-{i + 1}-{modo}.svg").write_text(svg_solto(c, gid, f, modo, LARGO, rot), encoding="utf-8")
                 k += 1
     if so is None:
         ui = c.ui
