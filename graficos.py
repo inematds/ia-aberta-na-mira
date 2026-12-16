@@ -329,7 +329,7 @@ def fontes_html(c, ids):
     out = []
     for i in ids:
         f = c.f[i]
-        out.append(f'<a href="{escape(f["url"])}" target="_blank" rel="noopener">{escape(f["nome"])}</a> ({c.data(f["publicado"])})')
+        out.append(f'<a href="{escape(f["url"])}" target="_blank" rel="noopener">{escape(f.get(f"nome_{c.lang}", f["nome"]))}</a> ({c.data(f["publicado"])})')
     return "; ".join(out)
 
 
@@ -404,7 +404,7 @@ def gera(lang, so=None):
     k = 0
     for gid in ids:
         for i, (cab, f) in enumerate(DESENHO[gid](c)[0]):
-            rot = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", cab)).strip() if i else None
+            rot = re.sub(r"\s+([:;,.])", r"\1", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", cab))).strip() if i else None
             for modo in CORES:
                 (dest / f"{gid}-{i + 1}-{modo}.svg").write_text(svg_solto(c, gid, f, modo, LARGO, rot), encoding="utf-8")
                 k += 1
