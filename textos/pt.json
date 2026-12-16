@@ -123,7 +123,7 @@
   "nivel_baixo": "Baixa: você já tem para onde ir.",
   "nivel_medio": "Média: dá para trabalhar, mas um fechamento iria doer.",
   "nivel_alto": "Alta: hoje, uma porta fechada para o seu trabalho.",
-  "acoes": "As 3 ações mais urgentes",
+  "acoes": "As ações mais urgentes (até 3)",
   "nada": "Nenhuma ação urgente: revise as respostas daqui a 3 meses.",
   "aviso": "Este kit não baixa nem roda modelo nenhum: ele só orienta. Rodar um modelo aberto grande pede máquina com placa de vídeo (GPU) ou um provedor que cobre pelo uso. Antes de baixar qualquer coisa, saiba o custo de máquina.",
   "pergunta": "Responda (sim/não)",

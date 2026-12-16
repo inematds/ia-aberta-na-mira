@@ -25,7 +25,8 @@ import plano_b  # noqa: E402
 D = json.loads((R / "dados.json").read_text(encoding="utf-8"))
 T = json.loads((R / "tendencias.json").read_text(encoding="utf-8"))
 G = {g["id"]: g for g in D["graficos"]}
-TX = {l: json.loads((R / f"textos/{l}.json").read_text(encoding="utf-8")) for l in graficos.LINGUAS}
+# idioma que ainda não existe (antes da tradução) fica de fora: os testes de EN/ES falham, o de PT roda
+TX = {l: json.loads((R / f"textos/{l}.json").read_text(encoding="utf-8")) for l in graficos.LINGUAS if (R / f"textos/{l}.json").exists()}
 # números que não são dado: ordinal, contagens de ações e de meses da revisão
 LIVRES = {"0", "1", "2", "3"}
 

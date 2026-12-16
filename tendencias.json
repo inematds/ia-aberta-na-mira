@@ -39,19 +39,19 @@
    "estado": "aberto",
    "historico": [],
    "pt": {
-    "tendencia": "O novo Congresso dos EUA (que começa em janeiro de 2027) cria uma regra federal de IA por cima das leis dos estados",
+    "tendencia": "O novo Congresso dos EUA cria uma regra federal de IA por cima das leis dos estados",
     "sinal": "Um projeto de lei federal de IA que passa por cima das leis estaduais é apresentado",
     "confirma": "um projeto assim foi apresentado, com número e texto públicos",
     "derruba": "nenhum projeto assim foi apresentado até a data"
    },
    "en": {
-    "tendencia": "The new US Congress, which starts in January 2027, creates a federal AI rule that overrides state laws",
+    "tendencia": "The new US Congress creates a federal AI rule that overrides state laws",
     "sinal": "Someone introduces a federal AI bill that would override state laws",
     "confirma": "someone introduced such a bill and its number and text are public",
     "derruba": "no one introduced such a bill by that date"
    },
    "es": {
-    "tendencia": "El nuevo Congreso de EE. UU. (que empieza en enero de 2027) crea una norma federal sobre IA que prevalece sobre las leyes estatales",
+    "tendencia": "El nuevo Congreso de EE. UU. crea una norma federal sobre IA que prevalece sobre las leyes estatales",
     "sinal": "Se presenta un proyecto de ley federal sobre IA que prevalecería sobre las leyes estatales",
     "confirma": "se presentó un proyecto así, con número y texto públicos",
     "derruba": "no se presentó ningún proyecto así hasta la fecha"

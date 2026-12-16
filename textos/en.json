@@ -136,7 +136,7 @@
   "nivel_baixo": "Low. You already have a backup.",
   "nivel_medio": "Medium. You can keep working, but losing access would hurt.",
   "nivel_alto": "High. If you lost access today, your work would stop.",
-  "acoes": "The 3 most urgent actions",
+  "acoes": "The most urgent actions (up to 3)",
   "nada": "There are no urgent actions. Review your answers in 3 months.",
   "aviso": "This kit only gives guidance. It does not download or run any models. To run a large open model, you need a computer with a graphics card (GPU) or a provider that charges for use. Before you download anything, find out what the hardware would cost.",
   "pergunta": "Answer yes/no",

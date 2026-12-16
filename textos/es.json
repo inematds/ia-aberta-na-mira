@@ -136,7 +136,7 @@
   "nivel_baixo": "Baja: ya tienes una alternativa.",
   "nivel_medio": "Media: puedes seguir trabajando, aunque te costaría si pierdes el acceso.",
   "nivel_alto": "Alta: hoy, si pierdes el acceso, tu trabajo se detiene.",
-  "acoes": "Las 3 acciones más urgentes",
+  "acoes": "Las acciones más urgentes (hasta 3)",
   "nada": "No hay acciones urgentes. Revisa tus respuestas en 3 meses.",
   "aviso": "Este kit solo te orienta. No descarga ni ejecuta modelos. Para ejecutar un modelo abierto grande necesitas una computadora con tarjeta gráfica (GPU) o un proveedor que cobre por el uso. Antes de descargar algo, averigua cuánto cuesta el equipo.",
   "pergunta": "Responde (sí/no)",

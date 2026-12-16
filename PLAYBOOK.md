@@ -84,10 +84,22 @@ python3 ferramentas/extrair_openrouter.py <pasta>/state-of-ai-2026.json
 
 Confira: a saída → `dados.json: 52 semanas de tokens, 52 de código, 4 laboratórios com preço, China 83.42% / 87.41%`
 
+### Passo 3b. Trazer as ferramentas do kit
+Objetivo: os scripts que desenham, cobram as datas, fazem o plano B e testam. 🧠 você
+
+```bash
+git clone https://github.com/inematds/ia-aberta-na-mira.git ../kit
+cp ../kit/graficos.py ../kit/plano_b.py ../kit/conferir.py .
+cp ../kit/testes/test_kit.py testes/
+cp ../kit/exemplos/*.json exemplos/
+```
+
+Confira: `ls *.py testes exemplos` → `conferir.py  graficos.py  plano_b.py`, `test_kit.py`, `meu-uso.json  uso-com-plano-b.json`
+
 ### Passo 4. Os sinais
 Objetivo: cada tendência com sinal, data nossa e página para conferir. 🧠 você
 
-Crie `tendencias.json`. Um sinal:
+Crie `tendencias.json` (ou copie o do kit: `cp ../kit/tendencias.json .`). Cada sinal tem também os textos `en` e `es`, com as mesmas chaves; você pode copiar o `pt` neles até o Passo 6. Um sinal:
 
 ```json
 {"id": "trace-act-comissao", "grafico": "1473-2026", "confere_em": "2027-03-31", "fontes": ["quiver"],
@@ -97,7 +109,7 @@ Crie `tendencias.json`. Um sinal:
         "confirma": "teve audiência ou votação na comissão", "derruba": "continua parado, sem nenhuma ação na comissão"}}
 ```
 
-Confira: `python3 conferir.py --hoje 2027-04-01 --vencidos` → mostra `trace-act-comissao` e `1 / 6`
+Confira: `python3 conferir.py --hoje 2027-04-01 --vencidos` → mostra `trace-act-comissao` e `1 / 6` com os 6 sinais do kit (com um sinal só, `1 / 1`). O `conferir.py` lê os rótulos de `textos/pt.json`: rode esta conferência depois do Passo 5, ou copie antes `cp ../kit/textos/pt.json textos/`.
 
 ### Passo 5. Os textos em português
 Objetivo: título de cada gráfico = a conclusão em uma frase; "o que mostra" e "cuidado ao ler". 🤖 Claude Code ou Codex
@@ -112,7 +124,7 @@ Leia dados.json e escreva textos/pt.json no mesmo formato do kit inematds/ia-abe
 Não invente número. Se faltar, escreva "não achei" e pare.
 ```
 
-Confira: `python3 testes/test_kit.py` → o teste `test_02` passa (todo número do texto existe nos dados)
+Confira: `python3 -m unittest testes.test_kit.Kit.test_02_numeros_dos_textos_pt_existem_nos_dados` → `OK` (todo número do texto existe nos dados). A suíte inteira só passa depois do Passo 6: até lá, `test_03` e `test_04` falham porque faltam EN e ES. Para seguir antes, copie o PT: `cp textos/pt.json textos/en.json && cp textos/pt.json textos/es.json`.
 
 ### Passo 6. EN e ES
 Objetivo: os mesmos textos em inglês e espanhol, com as mesmas chaves e os mesmos decimais. 🤖 tradutor
@@ -133,7 +145,7 @@ python3 testes/test_kit.py
 
 Confira:
 - `python3 plano_b.py --json --arquivo exemplos/meu-uso.json` → `{"nota": 9.0, "nivel": "nivel_alto", "acoes": ["so_um_provedor", "dados_sensiveis", "para_se_recusar"]}`
-- `python3 testes/test_kit.py` → `Ran 10 tests` e `OK`
+- `python3 testes/test_kit.py` → `Ran 10 tests` e `OK (skipped=1)`. O teste pulado é o `test_10`, que só roda com uma lista de palavras proibidas: `FONTE_PROIBIDA=<arquivo, uma palavra por linha> python3 testes/test_kit.py` → `OK`. Use para garantir que um nome que não pode aparecer (uma marca, uma pessoa) não entrou em nenhum arquivo.
 
 ## 5. Agendamento e monitoramento
 
